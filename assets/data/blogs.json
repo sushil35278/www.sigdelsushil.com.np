@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "Why We Abandoned Global Active-Active: The Rise of Cell-Based Architecture in 2026",
+    "summary": "As multi-region database synchronization hits physical latency limits and sovereign data laws tighten across APAC and Europe, engineering teams in 2026 are shifting toward Cell-Based Architecture (CBA). Here is a deep architectural analysis of why isolated fault domains are beating monolithic global meshes.",
+    "date": "29 November 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?cloud-architecture-distributed-servers",
+    "slug": "why-we-abandoned-global-active-active-the-rise-of-cell-based-architecture-in-2026",
+    "isPopular": false,
+    "link": "blog/why-we-abandoned-global-active-active-the-rise-of-cell-based-architecture-in-2026.html",
+    "id": 101
+  },
+  {
     "category": "AI & Machine Learning",
     "title": "Beyond Attention: Why 2026 Production Architectures Are Replacing Pure Transformers with Hybrid SSMs",
     "summary": "The KV-cache memory wall has rendered pure Transformer architectures economically and physically unviable for high-throughput, long-context production workloads. Here is an architectural deep-dive into how engineering teams are transitioning to hybrid State-Space Models (SSMs) to achieve linear time complexity without sacrificing recall.",
@@ -1185,18 +1197,6 @@
     "slug": "the-distributed-control-plane-paradox-re-evaluating-centralization-in-2026s-hyper-distributed-future",
     "isPopular": false,
     "link": "blog/the-distributed-control-plane-paradox-re-evaluating-centralization-in-2026s-hyper-distributed-future.html",
-    "id": 101
-  },
-  {
-    "category": "Cybersecurity",
-    "title": "The Great Decentralization: Debating Security Ownership in 2026's Cloud-Native World",
-    "summary": "As cloud-native architectures grow relentlessly complex, traditional centralized security models are showing cracks. In 2026, engineering leaders are locked in a critical debate: should security ownership be fully embedded within development teams, or does a central security function still hold the ultimate key? This isn't just an organizational shift; it's a fundamental re-evaluation of how we build and secure software.",
-    "date": "21 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?decentralized+cloud+security+architecture",
-    "slug": "the-great-decentralization-debating-security-ownership-in-2026s-cloud-native-world",
-    "isPopular": false,
-    "link": "blog/the-great-decentralization-debating-security-ownership-in-2026s-cloud-native-world.html",
     "id": 101
   }
 ]
