@@ -1,5 +1,17 @@
 [
   {
+    "category": "DevOps & SRE",
+    "title": "SRE in 2026: Is it a Platform Engineering Discipline, or the Universal Engineering Mindset?",
+    "summary": "As systems complexity escalates and developer experience becomes paramount, the lines between Site Reliability Engineering (SRE) and Platform Engineering are blurring. Are we witnessing the evolution of SRE into a specialized role building internal developer platforms, or should its principles underpin every engineer's approach to reliability? This post dives into the heated debate shaping our operational future in 2026 and beyond.",
+    "date": "30 November 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?platform-engineering-blueprint-devops",
+    "slug": "sre-in-2026-is-it-a-platform-engineering-discipline-or-the-universal-engineering-mindset",
+    "isPopular": false,
+    "link": "blog/sre-in-2026-is-it-a-platform-engineering-discipline-or-the-universal-engineering-mindset.html",
+    "id": 101
+  },
+  {
     "category": "Cloud Architecture",
     "title": "Why We Abandoned Global Active-Active: The Rise of Cell-Based Architecture in 2026",
     "summary": "As multi-region database synchronization hits physical latency limits and sovereign data laws tighten across APAC and Europe, engineering teams in 2026 are shifting toward Cell-Based Architecture (CBA). Here is a deep architectural analysis of why isolated fault domains are beating monolithic global meshes.",
@@ -1185,18 +1197,6 @@
     "slug": "the-pragmatic-shift-why-crdts-are-dominating-distributed-state-debates-in-2026",
     "isPopular": false,
     "link": "blog/the-pragmatic-shift-why-crdts-are-dominating-distributed-state-debates-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Distributed Systems",
-    "title": "The Distributed Control Plane Paradox: Re-evaluating Centralization in 2026's Hyper-Distributed Future",
-    "summary": "The relentless push towards hyper-distributed edge computing often overlooks the hidden complexities of managing vast, disparate systems. In 2026, senior engineers are grappling with a critical tension: how to maintain operational sanity, global consistency, and security amidst extreme decentralization. This post explores the nuanced debate around the strategic re-convergence of control planes and data consistency, arguing for a centralized orchestration amidst a distributed data plane.",
-    "date": "22 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?distributed-system-control-plane-management",
-    "slug": "the-distributed-control-plane-paradox-re-evaluating-centralization-in-2026s-hyper-distributed-future",
-    "isPopular": false,
-    "link": "blog/the-distributed-control-plane-paradox-re-evaluating-centralization-in-2026s-hyper-distributed-future.html",
     "id": 101
   }
 ]
