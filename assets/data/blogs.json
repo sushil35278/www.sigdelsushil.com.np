@@ -1,6 +1,18 @@
 [
   {
     "category": "Cybersecurity",
+    "title": "Beyond the Perimeter: Zero Trust in the Age of Hybrid Work & Sovereign Cloud in 2026",
+    "summary": "As the lines blur between on-premise, cloud, and the ephemeral perimeter of remote work, 2026 sees a critical debate: is Zero Trust Architecture truly the silver bullet, or are we overlooking nuanced implications, particularly for data sovereignty and nation-state threats?",
+    "date": "04 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?zero-trust-network-architecture-diagram",
+    "slug": "beyond-the-perimeter-zero-trust-in-the-age-of-hybrid-work-sovereign-cloud-in-2026",
+    "isPopular": false,
+    "link": "blog/beyond-the-perimeter-zero-trust-in-the-age-of-hybrid-work-sovereign-cloud-in-2026.html",
+    "id": 101
+  },
+  {
+    "category": "Cybersecurity",
     "title": "Zero-Day Resilience in 2026: Why Shift-Left is Failing and How Runtime Ephemerality Saves Us",
     "summary": "As software supply chain attacks and zero-days bypass traditional static analysis, engineering leaders in 2026 are shifting their focus from prevention to runtime ephemerality. Explore why the shift-left paradigm is hitting a wall and how immutable infrastructure is rewriting enterprise threat models.",
     "date": "01 December 2026",
@@ -1185,18 +1197,6 @@
     "slug": "the-great-2026-state-debate-why-tech-leaders-are-moving-beyond-server-components-to-local-first-crdts",
     "isPopular": false,
     "link": "blog/the-great-2026-state-debate-why-tech-leaders-are-moving-beyond-server-components-to-local-first-crdts.html",
-    "id": 101
-  },
-  {
-    "category": "Distributed Systems",
-    "title": "Reconciling Granularity: The 2026 Debate on Serverless Monoliths vs. Hyper-Granular Microservices",
-    "summary": "As serverless platforms mature, the architectural pendulum swings again. Senior engineering leaders in 2026 are confronting a critical question: Have we pushed microservice granularity too far, or do 'Serverless Monoliths' offer a pragmatic path forward for complex distributed systems? This post dives into the heated debate surrounding FaaS-based macroservices and optimal system decomposition.",
-    "date": "24 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?serverless-architecture-decision-tree",
-    "slug": "reconciling-granularity-the-2026-debate-on-serverless-monoliths-vs-hyper-granular-microservices",
-    "isPopular": false,
-    "link": "blog/reconciling-granularity-the-2026-debate-on-serverless-monoliths-vs-hyper-granular-microservices.html",
     "id": 101
   }
 ]
