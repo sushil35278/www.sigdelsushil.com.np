@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "Beyond Mega-Regions: Why 2026 Is the Year of Sovereign Micro-Clouds and Edge WASM",
+    "summary": "The architectural orthodoxy of centralizing workloads in hyperscaler mega-regions is buckling under escalating egress fees and strict national data sovereignty laws. Senior engineering teams in 2026 are replacing multi-region Kubernetes clusters with sovereign micro-clouds powered by WebAssembly runtimes and decentralized message meshes.",
+    "date": "05 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?edge-datacenter-fiber-optics",
+    "slug": "beyond-mega-regions-why-2026-is-the-year-of-sovereign-micro-clouds-and-edge-wasm",
+    "isPopular": false,
+    "link": "blog/beyond-mega-regions-why-2026-is-the-year-of-sovereign-micro-clouds-and-edge-wasm.html",
+    "id": 101
+  },
+  {
     "category": "Cybersecurity",
     "title": "Beyond the Perimeter: Zero Trust in the Age of Hybrid Work & Sovereign Cloud in 2026",
     "summary": "As the lines blur between on-premise, cloud, and the ephemeral perimeter of remote work, 2026 sees a critical debate: is Zero Trust Architecture truly the silver bullet, or are we overlooking nuanced implications, particularly for data sovereignty and nation-state threats?",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-the-region-why-cell-based-architecture-is-the-2026-standard-for-resilience",
     "isPopular": false,
     "link": "blog/beyond-the-region-why-cell-based-architecture-is-the-2026-standard-for-resilience.html",
-    "id": 101
-  },
-  {
-    "category": "Web Development",
-    "title": "The Great 2026 State Debate: Why Tech Leaders Are Moving Beyond Server Components to Local-First CRDTs",
-    "summary": "As server-driven rendering frameworks hit latency ceilings on variable networks, engineering teams in 2026 are split over the shift toward local-first WebAssembly architectures. This deep dive examines the tradeoffs between server-centric execution and client-side CRDT state synchronization.",
-    "date": "25 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?database-sync-network",
-    "slug": "the-great-2026-state-debate-why-tech-leaders-are-moving-beyond-server-components-to-local-first-crdts",
-    "isPopular": false,
-    "link": "blog/the-great-2026-state-debate-why-tech-leaders-are-moving-beyond-server-components-to-local-first-crdts.html",
     "id": 101
   }
 ]
