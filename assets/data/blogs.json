@@ -1,5 +1,17 @@
 [
   {
+    "category": "Distributed Systems",
+    "title": "Why High-Throughput Distributed Systems Are Retiring Multi-Raft in 2026",
+    "summary": "As cross-region latencies collide with tight tail-latency SLAs, engineering leaders are rethinking consensus architecture. This deep dive dissects why 2026 is witnessing an architectural pivot from Multi-Raft coordination toward deterministic transaction sequencing and epoch-based execution.",
+    "date": "07 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?distributed-database-cluster",
+    "slug": "why-high-throughput-distributed-systems-are-retiring-multi-raft-in-2026",
+    "isPopular": false,
+    "link": "blog/why-high-throughput-distributed-systems-are-retiring-multi-raft-in-2026.html",
+    "id": 101
+  },
+  {
     "category": "Cloud Architecture",
     "title": "Beyond Mega-Regions: Why 2026 Is the Year of Sovereign Micro-Clouds and Edge WASM",
     "summary": "The architectural orthodoxy of centralizing workloads in hyperscaler mega-regions is buckling under escalating egress fees and strict national data sovereignty laws. Senior engineering teams in 2026 are replacing multi-region Kubernetes clusters with sovereign micro-clouds powered by WebAssembly runtimes and decentralized message meshes.",
@@ -1185,18 +1197,6 @@
     "slug": "the-generalist-vs-specialist-divide-navigating-developer-careers-in-the-ai-augmented-2026-landscape",
     "isPopular": false,
     "link": "blog/the-generalist-vs-specialist-divide-navigating-developer-careers-in-the-ai-augmented-2026-landscape.html",
-    "id": 101
-  },
-  {
-    "category": "Cloud Architecture",
-    "title": "Beyond the Region: Why Cell-Based Architecture is the 2026 Standard for Resilience",
-    "summary": "As global cloud control planes face increasing stability challenges, senior architects are moving away from monolithic regional deployments toward Cell-Based Architecture (CBA). This shift marks a fundamental change in how we manage blast radius and data sovereignty in a fragmented geopolitical landscape.",
-    "date": "26 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?distributed-cloud-cells-abstract",
-    "slug": "beyond-the-region-why-cell-based-architecture-is-the-2026-standard-for-resilience",
-    "isPopular": false,
-    "link": "blog/beyond-the-region-why-cell-based-architecture-is-the-2026-standard-for-resilience.html",
     "id": 101
   }
 ]
