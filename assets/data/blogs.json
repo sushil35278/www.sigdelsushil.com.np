@@ -1,5 +1,17 @@
 [
   {
+    "category": "AI & Machine Learning",
+    "title": "The Death of Unconstrained Agents: Why 2026 Belongs to Deterministic AI State Machines",
+    "summary": "Engineering teams are abandoning open-ended autonomous agent loops in production. As enterprise adoption matures in 2026, deterministic state machines paired with logit-level grammar constraints have become the mandatory standard for enterprise software architecture.",
+    "date": "08 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?software-architecture-neural-network",
+    "slug": "the-death-of-unconstrained-agents-why-2026-belongs-to-deterministic-ai-state-machines",
+    "isPopular": false,
+    "link": "blog/the-death-of-unconstrained-agents-why-2026-belongs-to-deterministic-ai-state-machines.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Why High-Throughput Distributed Systems Are Retiring Multi-Raft in 2026",
     "summary": "As cross-region latencies collide with tight tail-latency SLAs, engineering leaders are rethinking consensus architecture. This deep dive dissects why 2026 is witnessing an architectural pivot from Multi-Raft coordination toward deterministic transaction sequencing and epoch-based execution.",
@@ -1185,18 +1197,6 @@
     "slug": "the-hyper-distributed-edge-navigating-state-sovereignty-and-serenity-in-2026",
     "isPopular": false,
     "link": "blog/the-hyper-distributed-edge-navigating-state-sovereignty-and-serenity-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Software Engineering",
-    "title": "The Generalist vs. Specialist Divide: Navigating Developer Careers in the AI-Augmented 2026 Landscape",
-    "summary": "As 2026 unfolds, a pivotal debate reshapes software engineering careers: is deep specialization the only path to relevance, or does broad generalist knowledge offer superior adaptability in an AI-driven world? This article delves into the strategic implications for developers and leaders, dissecting how AI is both fragmenting and unifying skill sets.",
-    "date": "27 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?generalist-vs-specialist-developer-ai-future",
-    "slug": "the-generalist-vs-specialist-divide-navigating-developer-careers-in-the-ai-augmented-2026-landscape",
-    "isPopular": false,
-    "link": "blog/the-generalist-vs-specialist-divide-navigating-developer-careers-in-the-ai-augmented-2026-landscape.html",
     "id": 101
   }
 ]
