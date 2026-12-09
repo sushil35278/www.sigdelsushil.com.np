@@ -1,6 +1,18 @@
 [
   {
     "category": "AI & Machine Learning",
+    "title": "Speculative Cascading and Edge SLMs in 2026: Architecting Past the Centralized Model Bottleneck",
+    "summary": "Relying purely on centralized hyperscaler model endpoints has become an architectural anti-pattern for low-latency, resilient systems. Here is how engineering teams are implementing speculative cascading with local small language models (SLMs) to cut P99 latencies by 68% and maintain uptime across unstable networks.",
+    "date": "09 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?edge-computing-datacenter-network",
+    "slug": "speculative-cascading-and-edge-slms-in-2026-architecting-past-the-centralized-model-bottleneck",
+    "isPopular": false,
+    "link": "blog/speculative-cascading-and-edge-slms-in-2026-architecting-past-the-centralized-model-bottleneck.html",
+    "id": 101
+  },
+  {
+    "category": "AI & Machine Learning",
     "title": "The Death of Unconstrained Agents: Why 2026 Belongs to Deterministic AI State Machines",
     "summary": "Engineering teams are abandoning open-ended autonomous agent loops in production. As enterprise adoption matures in 2026, deterministic state machines paired with logit-level grammar constraints have become the mandatory standard for enterprise software architecture.",
     "date": "08 December 2026",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-the-request-response-cycle-why-local-first-persistence-is-the-standard-for-2026",
     "isPopular": false,
     "link": "blog/beyond-the-request-response-cycle-why-local-first-persistence-is-the-standard-for-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Distributed Systems",
-    "title": "The Hyper-Distributed Edge: Navigating State, Sovereignty, and Serenity in 2026",
-    "summary": "As 2026 unfolds, the gravitational pull towards the hyper-distributed edge is undeniable, driven by performance, resilience, and early data sovereignty demands. This post dives deep into the complex architectural debates surrounding consistent state management and the escalating regulatory challenges of geo-distributed data, drawing on real-world experiences from Asia.",
-    "date": "28 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?distributed-data-nodes-world-map",
-    "slug": "the-hyper-distributed-edge-navigating-state-sovereignty-and-serenity-in-2026",
-    "isPopular": false,
-    "link": "blog/the-hyper-distributed-edge-navigating-state-sovereignty-and-serenity-in-2026.html",
     "id": 101
   }
 ]
