@@ -1,5 +1,17 @@
 [
   {
+    "category": "Web Development",
+    "title": "Local-First Architecture vs. Edge SSR in 2026: The State Management Tug-of-War",
+    "summary": "As web applications hit the limits of serverless edge rendering, engineering teams in 2026 are split between cloud-centric edge actions and client-side, local-first WASM data stores. Here is a technical breakdown of the performance data, network trade-offs, and architectural realities driving this debate.",
+    "date": "10 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?webassembly-database-network",
+    "slug": "local-first-architecture-vs-edge-ssr-in-2026-the-state-management-tug-of-war",
+    "isPopular": false,
+    "link": "blog/local-first-architecture-vs-edge-ssr-in-2026-the-state-management-tug-of-war.html",
+    "id": 101
+  },
+  {
     "category": "AI & Machine Learning",
     "title": "Speculative Cascading and Edge SLMs in 2026: Architecting Past the Centralized Model Bottleneck",
     "summary": "Relying purely on centralized hyperscaler model endpoints has become an architectural anti-pattern for low-latency, resilient systems. Here is how engineering teams are implementing speculative cascading with local small language models (SLMs) to cut P99 latencies by 68% and maintain uptime across unstable networks.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-the-api-why-2026-is-the-year-of-local-model-distillation-and-slms",
     "isPopular": false,
     "link": "blog/beyond-the-api-why-2026-is-the-year-of-local-model-distillation-and-slms.html",
-    "id": 101
-  },
-  {
-    "category": "Web Development",
-    "title": "Beyond the Request-Response Cycle: Why Local-First Persistence is the Standard for 2026",
-    "summary": "As we move into 2026, engineering leaders are shifting away from traditional cloud-centric CRUD architectures in favor of local-first patterns. This article explores how CRDTs and Wasm-powered databases are solving latency issues from Kathmandu to Tokyo.",
-    "date": "29 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?distributed-system-database-visual",
-    "slug": "beyond-the-request-response-cycle-why-local-first-persistence-is-the-standard-for-2026",
-    "isPopular": false,
-    "link": "blog/beyond-the-request-response-cycle-why-local-first-persistence-is-the-standard-for-2026.html",
     "id": 101
   }
 ]
