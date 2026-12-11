@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "WASM Component Model vs Containers: The 2026 Cloud Edge Architecture Debate",
+    "summary": "As infrastructure billing escalates and sub-millisecond SLA requirements expand in 2026, engineering teams are divided over replacing OCI containers with WebAssembly micro-runtimes. Here is an empirical analysis of WASI 0.2, cold-start telemetry, and the developer friction involved in production migrations.",
+    "date": "11 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?cloud-infrastructure-server-rack",
+    "slug": "wasm-component-model-vs-containers-the-2026-cloud-edge-architecture-debate",
+    "isPopular": false,
+    "link": "blog/wasm-component-model-vs-containers-the-2026-cloud-edge-architecture-debate.html",
+    "id": 101
+  },
+  {
     "category": "Web Development",
     "title": "Local-First Architecture vs. Edge SSR in 2026: The State Management Tug-of-War",
     "summary": "As web applications hit the limits of serverless edge rendering, engineering teams in 2026 are split between cloud-centric edge actions and client-side, local-first WASM data stores. Here is a technical breakdown of the performance data, network trade-offs, and architectural realities driving this debate.",
@@ -1185,18 +1197,6 @@
     "slug": "hybrid-rendering-the-future-of-web-dev-debating-server-first-in-2026",
     "isPopular": false,
     "link": "blog/hybrid-rendering-the-future-of-web-dev-debating-server-first-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "Beyond the API: Why 2026 is the Year of Local Model Distillation and SLMs",
-    "summary": "As the overhead of massive LLM APIs becomes unsustainable, senior architects are shifting toward local, task-specific Small Language Models (SLMs). This post explores the technical transition from 'prompting the giant' to 'distilling the specialist' for production-grade systems.",
-    "date": "30 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?edge-computing-neural-chip",
-    "slug": "beyond-the-api-why-2026-is-the-year-of-local-model-distillation-and-slms",
-    "isPopular": false,
-    "link": "blog/beyond-the-api-why-2026-is-the-year-of-local-model-distillation-and-slms.html",
     "id": 101
   }
 ]
