@@ -1,5 +1,17 @@
 [
   {
+    "category": "Web Development",
+    "title": "The Shifting Sands of Frontend: Rethinking Component State Management in 2026",
+    "summary": "As web applications grow in complexity, the venerable patterns for managing frontend component state are facing unprecedented scrutiny. This post dives into the evolving landscape, exploring the limitations of current approaches and the promising, albeit debated, directions senior developers and engineering leaders are considering for 2026.",
+    "date": "12 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?frontend-state-management-complexity",
+    "slug": "the-shifting-sands-of-frontend-rethinking-component-state-management-in-2026",
+    "isPopular": false,
+    "link": "blog/the-shifting-sands-of-frontend-rethinking-component-state-management-in-2026.html",
+    "id": 101
+  },
+  {
     "category": "Cloud Architecture",
     "title": "WASM Component Model vs Containers: The 2026 Cloud Edge Architecture Debate",
     "summary": "As infrastructure billing escalates and sub-millisecond SLA requirements expand in 2026, engineering teams are divided over replacing OCI containers with WebAssembly micro-runtimes. Here is an empirical analysis of WASI 0.2, cold-start telemetry, and the developer friction involved in production migrations.",
@@ -1185,18 +1197,6 @@
     "slug": "autonomous-code-cyber-risk-the-great-developer-security-debate-of-2026",
     "isPopular": false,
     "link": "blog/autonomous-code-cyber-risk-the-great-developer-security-debate-of-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Web Development",
-    "title": "Hybrid Rendering & The Future of Web Dev: Debating Server-First in 2026",
-    "summary": "In 2026, a fundamental shift is challenging the decade-long dominance of single-page applications. Senior developers are actively debating the pragmatic return to server-first experiences through hybrid rendering architectures, seeking optimal performance and developer efficiency.",
-    "date": "31 August 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?server-side-rendering-modern-web-architecture",
-    "slug": "hybrid-rendering-the-future-of-web-dev-debating-server-first-in-2026",
-    "isPopular": false,
-    "link": "blog/hybrid-rendering-the-future-of-web-dev-debating-server-first-in-2026.html",
     "id": 101
   }
 ]
