@@ -1,5 +1,17 @@
 [
   {
+    "category": "AI & Machine Learning",
+    "title": "Cascading Inference in 2026: Why Hybrid Model Routing Is the Future of Production AI",
+    "summary": "Sending every production query to a monolithic frontier LLM is breaking latency SLAs and unit economics across engineering organizations. Here is how hybrid model routing, speculative decoding, and lessons from Tokyo and Kathmandu are reshaping distributed inference architectures in 2026.",
+    "date": "13 December 2026",
+    "author": "Sushil Sigdel",
+    "image": "https://source.unsplash.com/featured/1200x800/?distributed-gpu-cluster",
+    "slug": "cascading-inference-in-2026-why-hybrid-model-routing-is-the-future-of-production-ai",
+    "isPopular": false,
+    "link": "blog/cascading-inference-in-2026-why-hybrid-model-routing-is-the-future-of-production-ai.html",
+    "id": 101
+  },
+  {
     "category": "Web Development",
     "title": "The Shifting Sands of Frontend: Rethinking Component State Management in 2026",
     "summary": "As web applications grow in complexity, the venerable patterns for managing frontend component state are facing unprecedented scrutiny. This post dives into the evolving landscape, exploring the limitations of current approaches and the promising, albeit debated, directions senior developers and engineering leaders are considering for 2026.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026",
     "isPopular": false,
     "link": "blog/beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Cybersecurity",
-    "title": "Autonomous Code & Cyber Risk: The Great Developer-Security Debate of 2026",
-    "summary": "As autonomous code generation moves from novelty to mainstream by 2026, engineering leaders face a critical dilemma: how do we harness unprecedented development velocity without introducing catastrophic security vulnerabilities? This post dives into the evolving cybersecurity landscape, offering strategies to secure our future software supply chain and navigate this profound architectural challenge.",
-    "date": "01 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "https://source.unsplash.com/featured/1200x800/?autonomous-code-cybersecurity-dilemma-futuristic",
-    "slug": "autonomous-code-cyber-risk-the-great-developer-security-debate-of-2026",
-    "isPopular": false,
-    "link": "blog/autonomous-code-cyber-risk-the-great-developer-security-debate-of-2026.html",
     "id": 101
   }
 ]
