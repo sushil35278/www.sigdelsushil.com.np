@@ -2,40 +2,43 @@
   <title id="cover-title">Beyond the Fetch Loop: Why Local-First is the Definitive Architecture of 2026</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="#110f24"/>
+      <stop offset="1" stop-color="#282043"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#53e2ea" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#53e2ea" stop-opacity="0"/>
+      <stop offset="0" stop-color="#53ea9e" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#53ea9e" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#background)"/>
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#53e2ea" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="#6a7ff0" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="690" y="190" width="460" height="420" rx="54" fill="#101a2d" stroke="#53ea9e" stroke-opacity=".4" stroke-width="3"/><path d="M720 250h400M720 550h400" stroke="#6ac8f0" stroke-opacity=".2" stroke-width="2"/>
   <g opacity=".95">
-      <path d="m820 330 105-60 105 60v125l-105 65-105-65zM820 330l105 65 105-65m-105 65v125"
-        fill="none" stroke="#53e2ea" stroke-width="12" stroke-linejoin="round"/>
-      <circle cx="820" cy="330" r="15" fill="#6a7ff0"/>
-      <circle cx="1030" cy="330" r="15" fill="#6a7ff0"/>
-      <circle cx="925" cy="270" r="15" fill="#6a7ff0"/>
-      <circle cx="925" cy="520" r="15" fill="#6a7ff0"/>
-    </g>
-  <text x="76" y="112" fill="#6a7ff0" font-size="22" letter-spacing="5"
+          <rect x="775" y="280" width="290" height="205" rx="18" fill="none"
+            stroke="#53ea9e" stroke-width="14"/>
+          <path d="M735 515h370l-38 34H773z" fill="none" stroke="#6ac8f0" stroke-width="12"
+            stroke-linejoin="round"/>
+          <circle cx="825" cy="370" r="18" fill="#6ac8f0"/>
+          <circle cx="920" cy="370" r="18" fill="#53ea9e"/>
+          <circle cx="1015" cy="370" r="18" fill="#6ac8f0"/>
+          <path d="M843 370h59m36 0h59M920 388v55m-95-55v55m190-55v55"
+            fill="none" stroke="#53ea9e" stroke-width="9" stroke-linecap="round"/>
+          <path d="M825 443h190" stroke="#6ac8f0" stroke-width="9" stroke-linecap="round"/>
+        </g>
+  <text x="76" y="112" fill="#6ac8f0" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="#e7ddff" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">WEB DEVELOPMENT</text>
-  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#53e2ea"/>
-  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond the Fetch Loop:</text>
-<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Why Local-First is the</text>
-<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Definitive Architecture</text>
-<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">of 2026</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#53ea9e"/>
+  <text x="76" y="330" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond the Fetch Loop:</text>
+<text x="76" y="394" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Why Local-First is the</text>
+<text x="76" y="458" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Definitive Architecture</text>
+<text x="76" y="522" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">of 2026</text>
   <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
     font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
 </svg>

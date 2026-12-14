@@ -10,6 +10,7 @@ BLOG_DIR = ROOT_DIR / "blog"
 BLOGS_FILE = ROOT_DIR / "assets" / "data" / "blogs.json"
 COVER_DIR = ROOT_DIR / "assets" / "images" / "blog-covers"
 BASE_URL = "https://sigdelsushil.com.np"
+COVER_ASSET_VERSION = "2"
 
 
 def _topic_hue(category):
@@ -53,14 +54,66 @@ def _wrap_title(title, max_chars=24, max_lines=4):
 
 
 def _topic_art(topic):
-    if any(word in topic for word in ("security", "zero trust", "identity", "cryptography")):
+    topic = re.sub(r"[^a-z0-9]+", " ", topic.lower())
+    words = set(topic.split())
+
+    if words.intersection({"security", "cybersecurity", "identity", "cryptography"}) or "zero trust" in topic:
         return """
           <path d="M920 240 1060 295v105c0 100-58 165-140 205-82-40-140-105-140-205V295z"
             fill="none" stroke="ACCENT" stroke-width="14" stroke-linejoin="round"/>
           <path d="m850 405 48 48 94-105" fill="none" stroke="ACCENT2" stroke-width="16"
             stroke-linecap="round" stroke-linejoin="round"/>
         """
-    if any(word in topic for word in ("web", "frontend", "mobile", "interface", "component")):
+    if words.intersection({"wasm", "webassembly", "wasi"}):
+        return """
+          <path d="m810 315 110-65 110 65v130l-110 65-110-65z" fill="none"
+            stroke="ACCENT" stroke-width="14" stroke-linejoin="round"/>
+          <path d="m865 347 55-32 55 32v66l-55 33-55-33z" fill="none"
+            stroke="ACCENT2" stroke-width="12" stroke-linejoin="round"/>
+          <path d="M920 250v65m110 0-55 32m55 98-55-32m-110 97v-65m-110-33 55-32m-55-65 55 32"
+            fill="none" stroke="ACCENT" stroke-width="8" stroke-linecap="round"/>
+        """
+    if words.intersection({"ai", "llm", "llms", "slm", "slms", "inference", "model", "models"}):
+        return """
+          <path d="m830 330 90-70 100 72-20 135-105 50-95-55zM830 330l65 132m25-202-5 197m100-125-105 62m85 73-80-10m-90-127 90 64"
+            fill="none" stroke="ACCENT" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="ACCENT2">
+            <circle cx="830" cy="330" r="17"/><circle cx="920" cy="260" r="17"/>
+            <circle cx="1020" cy="332" r="17"/><circle cx="1000" cy="467" r="17"/>
+            <circle cx="895" cy="517" r="17"/><circle cx="800" cy="462" r="17"/>
+            <circle cx="895" cy="462" r="21"/>
+          </g>
+        """
+    if "local first" in topic or words.intersection({"offline", "opfs"}):
+        return """
+          <rect x="775" y="280" width="290" height="205" rx="18" fill="none"
+            stroke="ACCENT" stroke-width="14"/>
+          <path d="M735 515h370l-38 34H773z" fill="none" stroke="ACCENT2" stroke-width="12"
+            stroke-linejoin="round"/>
+          <circle cx="825" cy="370" r="18" fill="ACCENT2"/>
+          <circle cx="920" cy="370" r="18" fill="ACCENT"/>
+          <circle cx="1015" cy="370" r="18" fill="ACCENT2"/>
+          <path d="M843 370h59m36 0h59M920 388v55m-95-55v55m190-55v55"
+            fill="none" stroke="ACCENT" stroke-width="9" stroke-linecap="round"/>
+          <path d="M825 443h190" stroke="ACCENT2" stroke-width="9" stroke-linecap="round"/>
+        """
+    if words.intersection({"database", "sql", "data", "crdt", "state"}):
+        return """
+          <ellipse cx="920" cy="315" rx="125" ry="48" fill="none" stroke="ACCENT" stroke-width="14"/>
+          <path d="M795 315v190c0 27 56 48 125 48s125-21 125-48V315M795 410c0 27 56 48 125 48s125-21 125-48"
+            fill="none" stroke="ACCENT2" stroke-width="12"/>
+          <path d="M795 505c0 27 56 48 125 48" fill="none" stroke="ACCENT" stroke-width="8"/>
+        """
+    if words.intersection({"mobile", "ios", "android", "phone"}):
+        return """
+          <rect x="835" y="235" width="170" height="330" rx="28" fill="none"
+            stroke="ACCENT" stroke-width="14"/>
+          <path d="M858 285h124M858 500h124" stroke="ACCENT2" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="920" cy="530" r="9" fill="ACCENT"/>
+          <path d="m878 370 34 34 69-78" fill="none" stroke="ACCENT2" stroke-width="13"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        """
+    if words.intersection({"web", "frontend", "interface", "component", "ssr", "browser"}):
         return """
           <rect x="760" y="275" width="330" height="250" rx="26" fill="none"
             stroke="ACCENT" stroke-width="14"/>
@@ -70,14 +123,25 @@ def _topic_art(topic):
           <path d="m855 400-45 38 45 38m115-76 45 38-45 38m-38-92-35 108"
             fill="none" stroke="ACCENT2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
         """
-    if any(word in topic for word in ("cloud", "edge", "server", "kubernetes", "infrastructure")):
+    if words.intersection({"cloud", "edge", "server", "kubernetes", "infrastructure"}):
         return """
           <path d="M815 465h235a75 75 0 0 0 0-150 112 112 0 0 0-211-20 87 87 0 0 0-24 170z"
             fill="none" stroke="ACCENT" stroke-width="14" stroke-linejoin="round"/>
           <path d="M900 350v130m-52-52 52-52 52 52" fill="none" stroke="ACCENT2"
             stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
         """
-    if any(word in topic for word in ("devops", "sre", "observability", "reliability", "monitoring")):
+    if words.intersection({"distributed", "consensus", "raft", "cluster"}):
+        return """
+          <path d="M805 320 920 265l115 55v150l-115 70-115-70zM805 320l115 70 115-70m-115 70v150"
+            fill="none" stroke="ACCENT" stroke-width="12" stroke-linejoin="round"/>
+          <g fill="ACCENT2">
+            <circle cx="805" cy="320" r="15"/><circle cx="920" cy="265" r="15"/>
+            <circle cx="1035" cy="320" r="15"/><circle cx="805" cy="470" r="15"/>
+            <circle cx="920" cy="540" r="15"/><circle cx="1035" cy="470" r="15"/>
+            <circle cx="920" cy="390" r="19"/>
+          </g>
+        """
+    if words.intersection({"devops", "sre", "observability", "reliability", "monitoring", "testing"}):
         return """
           <path d="M760 420h75l42-92 65 175 46-105 34 22h90" fill="none"
             stroke="ACCENT" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
@@ -95,12 +159,33 @@ def _topic_art(topic):
 
 def create_blog_cover(slug, title, category):
     digest = hashlib.sha256(slug.encode("utf-8")).digest()
-    hue = _topic_hue(category) + digest[0] % 35 - 17
+    hue = _topic_hue(category) + digest[0] % 100 - 50
     accent = _color(hue, 0.78, 0.62)
     accent2 = _color(hue + 48, 0.82, 0.68)
+    background_palettes = [
+        ("#0b1020", "#18243b", "#f8fafc", "#cbd5e1"),
+        ("#110f24", "#282043", "#fffaff", "#e7ddff"),
+        ("#0a1b1d", "#173b3e", "#f0ffff", "#c8e4e6"),
+        ("#21150f", "#3a271b", "#fff9f0", "#f0dcc7"),
+    ]
+    background_start, background_end, title_color, category_color = background_palettes[digest[1] % len(background_palettes)]
+    scene_variants = [
+        '<circle cx="920" cy="400" r="225" fill="#101a2d" stroke="ACCENT" stroke-opacity=".35" stroke-width="2"/><circle cx="920" cy="400" r="190" fill="none" stroke="ACCENT2" stroke-opacity=".22" stroke-width="2"/>',
+        '<path d="m920 180 250 145v190L920 660 670 515V325z" fill="#101a2d" stroke="ACCENT" stroke-opacity=".4" stroke-width="3"/><path d="m920 220 205 120v150L920 610 715 490V340z" fill="none" stroke="ACCENT2" stroke-opacity=".24" stroke-width="2"/>',
+        '<rect x="690" y="190" width="460" height="420" rx="54" fill="#101a2d" stroke="ACCENT" stroke-opacity=".4" stroke-width="3"/><path d="M720 250h400M720 550h400" stroke="ACCENT2" stroke-opacity=".2" stroke-width="2"/>',
+        '<circle cx="920" cy="400" r="235" fill="none" stroke="ACCENT" stroke-opacity=".34" stroke-width="3" stroke-dasharray="14 12"/><circle cx="920" cy="400" r="175" fill="#101a2d" stroke="ACCENT2" stroke-opacity=".3" stroke-width="3"/>',
+    ]
+    scene = scene_variants[digest[2] % len(scene_variants)].replace("ACCENT2", accent2).replace("ACCENT", accent)
+    texture_patterns = [
+        '<path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>',
+        '<circle cx="3" cy="3" r="2" fill="#fff" fill-opacity=".09"/>',
+        '<path d="M0 48 48 0M-12 12 12-12M36 60 60 36" fill="none" stroke="#fff" stroke-opacity=".055"/>',
+        '<path d="M24 0v48M0 24h48" fill="none" stroke="#fff" stroke-opacity=".045"/>',
+    ]
+    texture = texture_patterns[digest[3] % len(texture_patterns)]
     title_lines = _wrap_title(title)
     title_markup = "\n".join(
-        f'<text x="76" y="{330 + index * 64}" fill="#f8fafc" font-size="48" '
+        f'<text x="76" y="{330 + index * 64}" fill="{title_color}" font-size="48" '
         f'font-family="Arial, Helvetica, sans-serif" font-weight="700">{html.escape(line)}</text>'
         for index, line in enumerate(title_lines)
     )
@@ -109,11 +194,11 @@ def create_blog_cover(slug, title, category):
   <title id="cover-title">{html.escape(title)}</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="{background_start}"/>
+      <stop offset="1" stop-color="{background_end}"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      {texture}
     </pattern>
     <radialGradient id="glow">
       <stop offset="0" stop-color="{accent}" stop-opacity=".42"/>
@@ -124,12 +209,11 @@ def create_blog_cover(slug, title, category):
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="{accent}" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="{accent2}" stroke-opacity=".18" stroke-width="2"/>
+  {scene}
   <g opacity=".95">{art}</g>
   <text x="76" y="112" fill="{accent2}" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="{category_color}" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">{html.escape(category.upper())}</text>
   <rect x="76" y="230" width="84" height="5" rx="2.5" fill="{accent}"/>
   {title_markup}
@@ -139,7 +223,7 @@ def create_blog_cover(slug, title, category):
 """
     COVER_DIR.mkdir(parents=True, exist_ok=True)
     (COVER_DIR / f"{slug}.svg").write_text(svg, encoding="utf-8")
-    return f"/assets/images/blog-covers/{slug}.svg"
+    return f"/assets/images/blog-covers/{slug}.svg?v={COVER_ASSET_VERSION}"
 
 
 def _replace_schema_image(content, image_url):
@@ -216,7 +300,7 @@ def update_existing_blog_covers():
 
     blogs = json.loads(BLOGS_FILE.read_text(encoding="utf-8"))
     for blog in blogs:
-        blog["image"] = f"/assets/images/blog-covers/{blog['slug']}.svg"
+        blog["image"] = f"/assets/images/blog-covers/{blog['slug']}.svg?v={COVER_ASSET_VERSION}"
     BLOGS_FILE.write_text(json.dumps(blogs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Generated covers for {len(list(BLOG_DIR.glob('*.html')))} posts; updated {updated_pages} article pages.")
 

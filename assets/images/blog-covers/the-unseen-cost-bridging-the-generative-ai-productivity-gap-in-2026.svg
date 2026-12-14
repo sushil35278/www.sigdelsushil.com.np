@@ -2,40 +2,41 @@
   <title id="cover-title">The Unseen Cost: Bridging the Generative AI Productivity Gap in 2026</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="#110f24"/>
+      <stop offset="1" stop-color="#282043"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      <path d="M0 48 48 0M-12 12 12-12M36 60 60 36" fill="none" stroke="#fff" stroke-opacity=".055"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#537dea" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#537dea" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8553ea" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#8553ea" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#background)"/>
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#537dea" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="#b06af0" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="920" cy="400" r="235" fill="none" stroke="#8553ea" stroke-opacity=".34" stroke-width="3" stroke-dasharray="14 12"/><circle cx="920" cy="400" r="175" fill="#101a2d" stroke="#f06ade" stroke-opacity=".3" stroke-width="3"/>
   <g opacity=".95">
-      <path d="m820 330 105-60 105 60v125l-105 65-105-65zM820 330l105 65 105-65m-105 65v125"
-        fill="none" stroke="#537dea" stroke-width="12" stroke-linejoin="round"/>
-      <circle cx="820" cy="330" r="15" fill="#b06af0"/>
-      <circle cx="1030" cy="330" r="15" fill="#b06af0"/>
-      <circle cx="925" cy="270" r="15" fill="#b06af0"/>
-      <circle cx="925" cy="520" r="15" fill="#b06af0"/>
-    </g>
-  <text x="76" y="112" fill="#b06af0" font-size="22" letter-spacing="5"
+          <path d="m830 330 90-70 100 72-20 135-105 50-95-55zM830 330l65 132m25-202-5 197m100-125-105 62m85 73-80-10m-90-127 90 64"
+            fill="none" stroke="#8553ea" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#f06ade">
+            <circle cx="830" cy="330" r="17"/><circle cx="920" cy="260" r="17"/>
+            <circle cx="1020" cy="332" r="17"/><circle cx="1000" cy="467" r="17"/>
+            <circle cx="895" cy="517" r="17"/><circle cx="800" cy="462" r="17"/>
+            <circle cx="895" cy="462" r="21"/>
+          </g>
+        </g>
+  <text x="76" y="112" fill="#f06ade" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="#e7ddff" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">SOFTWARE ENGINEERING</text>
-  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#537dea"/>
-  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Unseen Cost:</text>
-<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Bridging the Generative</text>
-<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">AI Productivity Gap in</text>
-<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">2026</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#8553ea"/>
+  <text x="76" y="330" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Unseen Cost:</text>
+<text x="76" y="394" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Bridging the Generative</text>
+<text x="76" y="458" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">AI Productivity Gap in</text>
+<text x="76" y="522" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">2026</text>
   <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
     font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
 </svg>

@@ -2,38 +2,37 @@
   <title id="cover-title">The Great Attestation Divide: Securing the Software Supply Chain Beyond SCA in 2026</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="#110f24"/>
+      <stop offset="1" stop-color="#282043"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      <path d="M24 0v48M0 24h48" fill="none" stroke="#fff" stroke-opacity=".045"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#ea6453" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#ea6453" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ea5387" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#ea5387" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#background)"/>
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#ea6453" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="#f0e56a" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#ea5387" stroke-opacity=".35" stroke-width="2"/><circle cx="920" cy="400" r="190" fill="none" stroke="#f0a76a" stroke-opacity=".22" stroke-width="2"/>
   <g opacity=".95">
           <path d="M920 240 1060 295v105c0 100-58 165-140 205-82-40-140-105-140-205V295z"
-            fill="none" stroke="#ea6453" stroke-width="14" stroke-linejoin="round"/>
-          <path d="m850 405 48 48 94-105" fill="none" stroke="#f0e56a" stroke-width="16"
+            fill="none" stroke="#ea5387" stroke-width="14" stroke-linejoin="round"/>
+          <path d="m850 405 48 48 94-105" fill="none" stroke="#f0a76a" stroke-width="16"
             stroke-linecap="round" stroke-linejoin="round"/>
         </g>
-  <text x="76" y="112" fill="#f0e56a" font-size="22" letter-spacing="5"
+  <text x="76" y="112" fill="#f0a76a" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="#e7ddff" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">CYBERSECURITY</text>
-  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#ea6453"/>
-  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Great Attestation</text>
-<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Divide: Securing the</text>
-<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Software Supply Chain</text>
-<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond SCA in 2026</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#ea5387"/>
+  <text x="76" y="330" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Great Attestation</text>
+<text x="76" y="394" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Divide: Securing the</text>
+<text x="76" y="458" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Software Supply Chain</text>
+<text x="76" y="522" fill="#fffaff" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond SCA in 2026</text>
   <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
     font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
 </svg>

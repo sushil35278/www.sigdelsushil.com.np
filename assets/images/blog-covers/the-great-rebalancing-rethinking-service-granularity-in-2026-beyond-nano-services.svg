@@ -2,40 +2,39 @@
   <title id="cover-title">The Great Rebalancing: Rethinking Service Granularity in 2026 – Beyond Nano-services</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="#21150f"/>
+      <stop offset="1" stop-color="#3a271b"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      <circle cx="3" cy="3" r="2" fill="#fff" fill-opacity=".09"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#5367ea" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#5367ea" stop-opacity="0"/>
+      <stop offset="0" stop-color="#5355ea" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#5355ea" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#background)"/>
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#5367ea" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="#c46af0" stroke-opacity=".18" stroke-width="2"/>
+  <path d="m920 180 250 145v190L920 660 670 515V325z" fill="#101a2d" stroke="#5355ea" stroke-opacity=".4" stroke-width="3"/><path d="m920 220 205 120v150L920 610 715 490V340z" fill="none" stroke="#d36af0" stroke-opacity=".24" stroke-width="2"/>
   <g opacity=".95">
       <path d="m820 330 105-60 105 60v125l-105 65-105-65zM820 330l105 65 105-65m-105 65v125"
-        fill="none" stroke="#5367ea" stroke-width="12" stroke-linejoin="round"/>
-      <circle cx="820" cy="330" r="15" fill="#c46af0"/>
-      <circle cx="1030" cy="330" r="15" fill="#c46af0"/>
-      <circle cx="925" cy="270" r="15" fill="#c46af0"/>
-      <circle cx="925" cy="520" r="15" fill="#c46af0"/>
+        fill="none" stroke="#5355ea" stroke-width="12" stroke-linejoin="round"/>
+      <circle cx="820" cy="330" r="15" fill="#d36af0"/>
+      <circle cx="1030" cy="330" r="15" fill="#d36af0"/>
+      <circle cx="925" cy="270" r="15" fill="#d36af0"/>
+      <circle cx="925" cy="520" r="15" fill="#d36af0"/>
     </g>
-  <text x="76" y="112" fill="#c46af0" font-size="22" letter-spacing="5"
+  <text x="76" y="112" fill="#d36af0" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="#f0dcc7" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">SOFTWARE ENGINEERING</text>
-  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#5367ea"/>
-  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Great Rebalancing:</text>
-<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Rethinking Service</text>
-<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Granularity in 2026 –</text>
-<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond Nano-services</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#5355ea"/>
+  <text x="76" y="330" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Great Rebalancing:</text>
+<text x="76" y="394" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Rethinking Service</text>
+<text x="76" y="458" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Granularity in 2026 –</text>
+<text x="76" y="522" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond Nano-services</text>
   <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
     font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
 </svg>

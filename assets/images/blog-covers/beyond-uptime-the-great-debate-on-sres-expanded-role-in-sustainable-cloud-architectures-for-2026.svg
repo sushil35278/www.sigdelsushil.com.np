@@ -2,40 +2,37 @@
   <title id="cover-title">Beyond Uptime: The Great Debate on SRE&#x27;s Expanded Role in Sustainable Cloud Architectures for 2026</title>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#18243b"/>
+      <stop offset="0" stop-color="#21150f"/>
+      <stop offset="1" stop-color="#3a271b"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+      <path d="M24 0v48M0 24h48" fill="none" stroke="#fff" stroke-opacity=".045"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#53eaad" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#53eaad" stop-opacity="0"/>
+      <stop offset="0" stop-color="#53c9ea" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#53c9ea" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="800" fill="url(#background)"/>
   <rect width="1200" height="800" fill="url(#grid)"/>
   <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
   <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
-  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#53eaad" stroke-opacity=".35" stroke-width="2"/>
-  <circle cx="920" cy="400" r="190" fill="none" stroke="#6abbf0" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="920" cy="400" r="235" fill="none" stroke="#53c9ea" stroke-opacity=".34" stroke-width="3" stroke-dasharray="14 12"/><circle cx="920" cy="400" r="175" fill="#101a2d" stroke="#6d6af0" stroke-opacity=".3" stroke-width="3"/>
   <g opacity=".95">
-      <path d="m820 330 105-60 105 60v125l-105 65-105-65zM820 330l105 65 105-65m-105 65v125"
-        fill="none" stroke="#53eaad" stroke-width="12" stroke-linejoin="round"/>
-      <circle cx="820" cy="330" r="15" fill="#6abbf0"/>
-      <circle cx="1030" cy="330" r="15" fill="#6abbf0"/>
-      <circle cx="925" cy="270" r="15" fill="#6abbf0"/>
-      <circle cx="925" cy="520" r="15" fill="#6abbf0"/>
-    </g>
-  <text x="76" y="112" fill="#6abbf0" font-size="22" letter-spacing="5"
+          <path d="M815 465h235a75 75 0 0 0 0-150 112 112 0 0 0-211-20 87 87 0 0 0-24 170z"
+            fill="none" stroke="#53c9ea" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M900 350v130m-52-52 52-52 52 52" fill="none" stroke="#6d6af0"
+            stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+  <text x="76" y="112" fill="#6d6af0" font-size="22" letter-spacing="5"
     font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
-  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+  <text x="76" y="205" fill="#f0dcc7" font-size="22" letter-spacing="1.5"
     font-family="Arial, Helvetica, sans-serif">DEVOPS &amp; SRE</text>
-  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#53eaad"/>
-  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond Uptime: The Great</text>
-<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Debate on SRE&#x27;s Expanded</text>
-<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Role in Sustainable</text>
-<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Cloud Architectures for...</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#53c9ea"/>
+  <text x="76" y="330" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Beyond Uptime: The Great</text>
+<text x="76" y="394" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Debate on SRE&#x27;s Expanded</text>
+<text x="76" y="458" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Role in Sustainable</text>
+<text x="76" y="522" fill="#fff9f0" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Cloud Architectures for...</text>
   <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
     font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
 </svg>

@@ -5,6 +5,7 @@ import re
 import random
 import html
 from google import genai
+from blog_content_formats import ARTICLE_FORMATS
 from blog_html_sanitizer import sanitize_blog_html
 from generate_blog_covers import create_blog_cover
 
@@ -93,30 +94,38 @@ def generate_blog_content():
         with open(BLOGS_FILE, 'r') as f:
             existing_blogs = json.load(f)
         existing_titles = {b['title'].lower() for b in existing_blogs}
+        recent_titles = [b.get("title", "") for b in existing_blogs[:20] if b.get("title")]
     except:
         existing_titles = set()
+        recent_titles = []
     
     models_to_try = get_prioritized_models()
     target_topic = random.choice(TECH_CATEGORIES)
-    
+    article_format, format_guidance = random.choice(ARTICLE_FORMATS)
+    titles_to_avoid = "\n".join(f"- {title}" for title in recent_titles)
+
     prompt = f"""
-    Act as a senior software architect and respected tech blogger with 10+ years of experience.
-    Write a high-quality, deeply interesting blog post about a SPECIFIC trend in {target_topic} that senior developers and engineering leaders are debating in 2026.
+    Write a technically rigorous, reader-first article about one narrow, useful problem in {target_topic}.
+    Use the editorial format "{article_format}": {format_guidance}
 
     CRITICAL INSTRUCTIONS:
-    1. Write with a professional, evidence-driven tone. Avoid marketing fluff and AI-sounding filler.
-    2. Do not use buzzword phrases like synergy, disruptive, game-changer, best-in-class, cutting edge, thought leader, mobilize, monetize, AI-powered, or next generation unless they are explicitly justified.
-    3. Include useful examples and code in <pre><code> tags when relevant. Cite reliable sources with URLs for factual claims and statistics; never invent data, citations, benchmarks, or quotes.
-    4. Structure: Intro hook, 3-4 main sections with <h3>, Pro Tips, Future Predictions, Conclusion with CTA.
-    5. Provide original, specific analysis. Do not claim personal experience or force Nepal/Japan references unless supported and relevant.
-    6. Target 800-1200 words without padding; prioritize accuracy, clarity, and practical value over length.
-    7. Use a clear, accurate, reader-focused title. Do not force keywords such as "2026" or "future" when they do not fit naturally.
-    8. Return ONLY a JSON object with the fields below and no extra commentary.
+    1. Choose a specific technical question, failure mode, design decision, or implementation problem; do not write a generic trend roundup.
+    2. Vary the opening, section sequence, examples, and conclusion to fit the chosen format. Do not reuse a fixed intro/three-sections/tips/predictions/CTA template.
+    3. Do not repeat the premise, central argument, examples, or title pattern of recent posts listed below.
+    4. Use a professional, evidence-aware tone. Never invent statistics, benchmarks, citations, quotes, production incidents, or personal experience. Clearly label hypothetical examples.
+    5. Include code, tables, checklists, or decision criteria only when they materially help. Keep code accurate and explain assumptions.
+    6. Cite reliable source URLs only for claims that need support; if you cannot provide a reliable source, omit the unsupported precise claim.
+    7. Do not force Nepal/Japan references, "2026", or "future" into the article unless they genuinely fit.
+    8. Target 800-1200 words without padding, with at least three useful <h3> sections.
+    9. Return ONLY a JSON object with the fields below and no extra commentary.
+
+    Recent titles to avoid repeating:
+    {titles_to_avoid}
 
     Return ONLY a JSON object:
     - category: The category (must be one of: {", ".join(TECH_CATEGORIES)})
-    - title: A catchy, SEO-optimized headline (include keywords like '2026', 'future')
-    - summary: A compelling 2-3 sentence hook.
+    - title: A clear, specific, accurate headline written for readers and search.
+    - summary: A factual 2-3 sentence description of what readers will learn.
     - content: The full HTML content.
     """
     
