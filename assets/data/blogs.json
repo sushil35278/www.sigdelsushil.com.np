@@ -1,5 +1,17 @@
 [
   {
+    "category": "Distributed Systems",
+    "title": "Choosing a Partition Strategy for High-Throughput Stream Ingestion in Apache Kafka",
+    "summary": "An architectural decision analysis comparing key-based hashing, sticky partitioning, and custom round-robin strategies for distributed stream ingestion, examining their impact on tail latency, consumer rebalances, and stateful processing.",
+    "date": "14 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "choosing-a-partition-strategy-for-high-throughput-stream-ingestion-in-apache-kafka",
+    "image": "/assets/images/blog-covers/choosing-a-partition-strategy-for-high-throughput-stream-ingestion-in-apache-kafka.svg?v=2",
+    "isPopular": false,
+    "link": "blog/choosing-a-partition-strategy-for-high-throughput-stream-ingestion-in-apache-kafka.html",
+    "id": 101
+  },
+  {
     "category": "AI & Machine Learning",
     "title": "Cascading Inference in 2026: Why Hybrid Model Routing Is the Future of Production AI",
     "summary": "Sending every production query to a monolithic frontier LLM is breaking latency SLAs and unit economics across engineering organizations. Here is how hybrid model routing, speculative decoding, and lessons from Tokyo and Kathmandu are reshaping distributed inference architectures in 2026.",
@@ -1185,18 +1197,6 @@
     "slug": "the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026",
     "isPopular": false,
     "link": "blog/the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Distributed Systems",
-    "title": "Beyond Microservices: Why Cell-Based Architectures are Dominating Distributed Systems in 2026",
-    "summary": "The industry is shifting away from monolithic global control planes. Discover why Cell-Based Architecture (CBA) has become the primary defense against global cascading failures and strict data sovereignty laws in 2026.",
-    "date": "02 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026.svg?v=2",
-    "slug": "beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026",
-    "isPopular": false,
-    "link": "blog/beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026.html",
     "id": 101
   }
 ]
