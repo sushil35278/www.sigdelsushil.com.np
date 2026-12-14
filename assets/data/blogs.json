@@ -1,6 +1,18 @@
 [
   {
     "category": "Distributed Systems",
+    "title": "Migrating a Stateful Stream Processor from Local RocksDB to Tiered Remote Storage Without Downtime",
+    "summary": "Learn a rigorous playbook for migrating stateful stream processing applications from local RocksDB instances to tiered remote storage. This guide covers pre-migration readiness, phased dual-writes, strict rollback criteria, and operational risk mitigation.",
+    "date": "14 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "migrating-a-stateful-stream-processor-from-local-rocksdb-to-tiered-remote-storage-without-downtime",
+    "image": "/assets/images/blog-covers/migrating-a-stateful-stream-processor-from-local-rocksdb-to-tiered-remote-storage-without-downtime.svg?v=2",
+    "isPopular": false,
+    "link": "blog/migrating-a-stateful-stream-processor-from-local-rocksdb-to-tiered-remote-storage-without-downtime.html",
+    "id": 101
+  },
+  {
+    "category": "Distributed Systems",
     "title": "Choosing a Partition Strategy for High-Throughput Stream Ingestion in Apache Kafka",
     "summary": "An architectural decision analysis comparing key-based hashing, sticky partitioning, and custom round-robin strategies for distributed stream ingestion, examining their impact on tail latency, consumer rebalances, and stateful processing.",
     "date": "14 December 2026",
@@ -1185,18 +1197,6 @@
     "slug": "the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions",
     "isPopular": false,
     "link": "blog/the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "The Great Divide: Centralized Cloud AI vs. Federated Edge Intelligence in 2026",
-    "summary": "As we navigate 2026, the foundational debate in AI architecture isn't about *if* to leverage machine learning, but *where* and *how*. Engineering leaders are grappling with the critical choice between traditional centralized cloud-based AI and the burgeoning decentralized paradigms of federated learning and on-device intelligence. This strategic pivot, driven by privacy, latency, and data gravity, demands a fresh look at our ML stacks.",
-    "date": "03 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026.svg?v=2",
-    "slug": "the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026",
-    "isPopular": false,
-    "link": "blog/the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026.html",
     "id": 101
   }
 ]
