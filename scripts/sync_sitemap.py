@@ -1,5 +1,4 @@
 import os
-import datetime
 from xml.dom import minidom
 
 def generate_sitemap():
@@ -9,12 +8,12 @@ def generate_sitemap():
     
     # Files to include in the root
     root_files = [
-        {"path": "index.html", "priority": "1.0", "changefreq": "daily", "loc": base_url},
-        {"path": "index-ja.html", "priority": "0.8", "changefreq": "daily", "loc": base_url + "index-ja.html"},
-        {"path": "privacy-policy.html", "priority": "0.3", "changefreq": "yearly", "loc": base_url + "privacy-policy.html"},
-        {"path": "terms-of-service.html", "priority": "0.3", "changefreq": "yearly", "loc": base_url + "terms-of-service.html"},
-        {"path": "sushil_sigdel.pdf", "priority": "0.5", "changefreq": "monthly", "loc": base_url + "sushil_sigdel.pdf"},
-        {"path": "sushil_sigdel_jp.pdf", "priority": "0.5", "changefreq": "monthly", "loc": base_url + "sushil_sigdel_jp.pdf"},
+        {"path": "index.html", "loc": base_url},
+        {"path": "index-ja.html", "loc": base_url + "index-ja.html"},
+        {"path": "privacy-policy.html", "loc": base_url + "privacy-policy.html"},
+        {"path": "terms-of-service.html", "loc": base_url + "terms-of-service.html"},
+        {"path": "Sushil_Sigdel.pdf", "loc": base_url + "Sushil_Sigdel.pdf"},
+        {"path": "Sushil_Sigdel_jp.pdf", "loc": base_url + "Sushil_Sigdel_jp.pdf"},
     ]
     
     blog_dir = os.path.join(root_dir, "blog")
@@ -24,15 +23,11 @@ def generate_sitemap():
         for file in os.listdir(blog_dir):
             if file.endswith(".html"):
                 blog_urls.append({
-                    "loc": base_url + "blog/" + file,
-                    "priority": "0.8",
-                    "changefreq": "monthly"
+                    "loc": base_url + "blog/" + file
                 })
     
     # Sort blog URLs for consistency
     blog_urls.sort(key=lambda x: x['loc'])
-    
-    today = datetime.datetime.now().strftime("%Y-%m-%d")
     
     # Create the XML structure
     urlset = minidom.Document().createElement('urlset')
@@ -47,18 +42,6 @@ def generate_sitemap():
         loc_node = doc.createElement('loc')
         loc_node.appendChild(doc.createTextNode(url_data['loc']))
         url_node.appendChild(loc_node)
-        
-        lastmod_node = doc.createElement('lastmod')
-        lastmod_node.appendChild(doc.createTextNode(today))
-        url_node.appendChild(lastmod_node)
-        
-        freq_node = doc.createElement('changefreq')
-        freq_node.appendChild(doc.createTextNode(url_data['changefreq']))
-        url_node.appendChild(freq_node)
-        
-        pri_node = doc.createElement('priority')
-        pri_node.appendChild(doc.createTextNode(url_data['priority']))
-        url_node.appendChild(pri_node)
         
         urlset.appendChild(url_node)
 

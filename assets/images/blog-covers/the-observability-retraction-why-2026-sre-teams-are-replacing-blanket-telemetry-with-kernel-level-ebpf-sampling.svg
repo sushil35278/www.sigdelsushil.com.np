@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">The Observability Retraction: Why 2026 SRE Teams Are Replacing Blanket Telemetry with Kernel-Level eBPF Sampling</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#18243b"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#53ea80" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#53ea80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#background)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <circle cx="920" cy="400" r="390" fill="url(#glow)"/>
+  <path d="M0 690 1200 520v280H0z" fill="#050914" opacity=".42"/>
+  <circle cx="920" cy="400" r="225" fill="#101a2d" stroke="#53ea80" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="920" cy="400" r="190" fill="none" stroke="#6ae3f0" stroke-opacity=".18" stroke-width="2"/>
+  <g opacity=".95">
+      <path d="m820 330 105-60 105 60v125l-105 65-105-65zM820 330l105 65 105-65m-105 65v125"
+        fill="none" stroke="#53ea80" stroke-width="12" stroke-linejoin="round"/>
+      <circle cx="820" cy="330" r="15" fill="#6ae3f0"/>
+      <circle cx="1030" cy="330" r="15" fill="#6ae3f0"/>
+      <circle cx="925" cy="270" r="15" fill="#6ae3f0"/>
+      <circle cx="925" cy="520" r="15" fill="#6ae3f0"/>
+    </g>
+  <text x="76" y="112" fill="#6ae3f0" font-size="22" letter-spacing="5"
+    font-family="Arial, Helvetica, sans-serif" font-weight="700">TECHNO TRENDS</text>
+  <text x="76" y="205" fill="#cbd5e1" font-size="22" letter-spacing="1.5"
+    font-family="Arial, Helvetica, sans-serif">DEVOPS &amp; SRE</text>
+  <rect x="76" y="230" width="84" height="5" rx="2.5" fill="#53ea80"/>
+  <text x="76" y="330" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">The Observability</text>
+<text x="76" y="394" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Retraction: Why 2026 SRE</text>
+<text x="76" y="458" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Teams Are Replacing</text>
+<text x="76" y="522" fill="#f8fafc" font-size="48" font-family="Arial, Helvetica, sans-serif" font-weight="700">Blanket Telemetry with...</text>
+  <text x="76" y="720" fill="#94a3b8" font-size="18" letter-spacing="3"
+    font-family="Arial, Helvetica, sans-serif">SUSHIL SIGDEL  /  ENGINEERING &amp; TECHNOLOGY</text>
+</svg>

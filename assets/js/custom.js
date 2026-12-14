@@ -462,16 +462,52 @@
       });
     };
 
+    const blogDateIso = (date) => {
+      const timestamp = Date.parse(date);
+      return Number.isNaN(timestamp) ? '' : new Date(timestamp).toISOString().slice(0, 10);
+    };
+
     const escapeRegExp = (string) => {
       return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     };
 
+    const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (character) => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    })[character]);
+
+    const safeHttpUrl = (value) => {
+      const candidate = String(value ?? '').trim();
+      if (!candidate) return '';
+
+      try {
+        const url = new URL(candidate, window.location.href);
+        return url.protocol === 'http:' || url.protocol === 'https:' ? candidate : '';
+      } catch {
+        return '';
+      }
+    };
+
     const highlightText = (text, query) => {
-      if (!query) return text;
+      const source = String(text ?? '');
+      if (!query) return escapeHtml(source);
       const escapedQuery = escapeRegExp(query.trim());
-      if (!escapedQuery) return text;
+      if (!escapedQuery) return escapeHtml(source);
       const regex = new RegExp(`(${escapedQuery})`, 'gi');
-      return text.replace(regex, '<span class="search-highlight">$1</span>');
+      let highlighted = '';
+      let lastIndex = 0;
+      let match;
+
+      while ((match = regex.exec(source)) !== null) {
+        highlighted += escapeHtml(source.slice(lastIndex, match.index));
+        highlighted += `<span class="search-highlight">${escapeHtml(match[0])}</span>`;
+        lastIndex = regex.lastIndex;
+      }
+
+      return highlighted + escapeHtml(source.slice(lastIndex));
     };
 
     const setupBlogSearch = () => {
@@ -525,6 +561,17 @@
       const discoverMoreText = isJapanese ? 'さらに発見' : 'Discover More';
       const byText = isJapanese ? '投稿者:' : 'By:';
 
+      if (window.location.protocol === 'file:') {
+        const previewMessage = isJapanese
+          ? '検索と全記事一覧にはローカルWebサーバーが必要です。例: python3 -m http.server 8000'
+          : 'Search and the full post list need a local web server. Run <code>python3 -m http.server 8000</code> and open <code>http://localhost:8000</code>.';
+        blogContainer.find('.blog-file-preview-notice').remove();
+        blogContainer.prepend(`<div class="col-lg-12 text-center blog-file-preview-notice" role="status"><p>${previewMessage}</p></div>`);
+        $('#blog-search-row :input').prop('disabled', true);
+        pagContainer.empty();
+        return;
+      }
+
       fetch('assets/data/blogs.json')
         .then(response => response.json())
         .then(blogs => {
@@ -534,10 +581,11 @@
             return;
           }
 
+          const sortedBlogs = [...blogs].sort((a, b) => new Date(b.date) - new Date(a.date));
           blogContainer.empty();
           pagContainer.empty();
 
-          const filteredBlogs = filterBlogs(blogs, currentBlogSearchQuery);
+          const filteredBlogs = filterBlogs(sortedBlogs, currentBlogSearchQuery);
           if (filteredBlogs.length === 0) {
             const noResultsMessage = isJapanese ? '検索条件に一致するブログは見つかりませんでした。' : 'No blogs found matching your search.';
             blogContainer.html(`<div class="col-lg-12 text-center"><p>${noResultsMessage}</p></div>`);
@@ -546,8 +594,8 @@
 
           if (currentBlogSearchQuery) {
             const resultCountText = isJapanese
-              ? `${filteredBlogs.length}件の検索結果: "${currentBlogSearchQuery}"`
-              : `Showing ${filteredBlogs.length} result${filteredBlogs.length === 1 ? '' : 's'} for "${currentBlogSearchQuery}"`;
+              ? `${filteredBlogs.length}件の検索結果: "${escapeHtml(currentBlogSearchQuery)}"`
+              : `Showing ${filteredBlogs.length} result${filteredBlogs.length === 1 ? '' : 's'} for "${escapeHtml(currentBlogSearchQuery)}"`;
             blogContainer.append(`<div class="col-lg-12" style="margin-bottom: 20px;"><p>${resultCountText}</p></div>`);
           }
 
@@ -559,31 +607,30 @@
           const showFeaturedLayout = (pageNum === 1 && !currentBlogSearchQuery);
           if (showFeaturedLayout) {
             // --- PAGE 1: Featured + Sidebar Layout ---
-            const popularBlogs = blogs.filter(b => b.isPopular).slice(0, 2);
-            const featuredBlog = popularBlogs.length > 0 ? popularBlogs[0] : blogs[0];
-            const sideBlogs = blogs.filter(b => b.id !== featuredBlog.id).slice(0, 3);
+            const featuredBlog = sortedBlogs[0];
+            const sideBlogs = sortedBlogs.slice(1, 4);
 
             let featuredHtml = `
               <div class="col-lg-6 show-up wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
                 <div class="blog-post">
                   <div class="thumb">
-                    <a href="${featuredBlog.link}" target="_blank" rel="noopener">
-                      <img src="${featuredBlog.image}" alt="${featuredBlog.title}" width="550" height="350" loading="lazy" decoding="async" onerror="this.src='assets/images/bloghome.png'">
+                    <a href="${escapeHtml(safeHttpUrl(featuredBlog.link) || '#')}" target="_blank" rel="noopener">
+                      <img src="${escapeHtml(safeHttpUrl(featuredBlog.image) || 'assets/images/bloghome.png')}" alt="${escapeHtml(featuredBlog.title)}" width="550" height="350" loading="lazy" decoding="async" onerror="this.src='assets/images/bloghome.png'">
                     </a>
                   </div>
                   <div class="down-content">
-                    <span class="category">${featuredBlog.category}</span>
-                    <span class="date">${featuredBlog.date}</span>
-                    <a href="${featuredBlog.link}" target="_blank" rel="noopener">
-                      <h4>${featuredBlog.title}</h4>
+                    <span class="category">${escapeHtml(featuredBlog.category)}</span>
+                    <time class="date" datetime="${escapeHtml(blogDateIso(featuredBlog.date))}">${escapeHtml(featuredBlog.date)}</time>
+                    <a href="${escapeHtml(safeHttpUrl(featuredBlog.link) || '#')}" target="_blank" rel="noopener">
+                      <h4>${escapeHtml(featuredBlog.title)}</h4>
                     </a>
-                    <p>${featuredBlog.summary}... <a href="${featuredBlog.link}" target="_blank" rel="noopener"> ${seeMoreText}</a></p>
+                    <p>${escapeHtml(featuredBlog.summary)}... <a href="${escapeHtml(safeHttpUrl(featuredBlog.link) || '#')}" target="_blank" rel="noopener"> ${seeMoreText}</a></p>
                     <span class="author">
-                      <img src="assets/images/sushil.JPG" alt="${featuredBlog.author}" width="40" height="40" loading="lazy" decoding="async">
-                      ${byText} ${featuredBlog.author}
+                      <img src="assets/images/sushil.JPG" alt="${escapeHtml(featuredBlog.author)}" width="40" height="40" loading="lazy" decoding="async">
+                      ${byText} ${escapeHtml(featuredBlog.author)}
                     </span>
                     <div class="border-first-button">
-                      <a href="${featuredBlog.link}" target="_blank" rel="noopener">${discoverMoreText}</a>
+                      <a href="${escapeHtml(safeHttpUrl(featuredBlog.link) || '#')}" target="_blank" rel="noopener">${discoverMoreText}</a>
                     </div>
                   </div>
                 </div>
@@ -631,7 +678,8 @@
         })
         .catch(error => {
           console.error('Error loading blogs:', error);
-          blogContainer.html(`<div class="col-lg-12 text-center"><p>${isJapanese ? 'エラーが発生しました。' : 'An error occurred while loading blogs.'}</p></div>`);
+          blogContainer.find('.blog-load-error').remove();
+          blogContainer.prepend(`<div class="col-lg-12 text-center blog-load-error" role="status"><p>${isJapanese ? 'エラーが発生しました。' : 'Unable to refresh blog posts. Showing the available links.'}</p></div>`);
         });
     };
 
@@ -640,24 +688,26 @@
       const highlightedTitle = highlightText(blog.title, query);
       const highlightedSummary = highlightText(blog.summary, query);
       const highlightedCategory = highlightText(blog.category, query);
+      const blogUrl = escapeHtml(safeHttpUrl(blog.link) || '#');
+      const imageUrl = escapeHtml(safeHttpUrl(blog.image) || 'assets/images/bloghome.png');
 
       return `
         <div class="col-lg-12">
           <div class="post-item ${isLast ? 'last-post-item' : ''}">
             <div class="thumb">
-              <a href="${blog.link}" target="_blank" rel="noopener">
-                <img src="${blog.image}" alt="${blog.title}" width="150" height="150" style="object-fit: cover;" loading="lazy" decoding="async" onerror="this.src='assets/images/bloghome.png'">
+              <a href="${blogUrl}" target="_blank" rel="noopener">
+                <img src="${imageUrl}" alt="${escapeHtml(blog.title)}" width="150" height="150" style="object-fit: cover;" loading="lazy" decoding="async" onerror="this.src='assets/images/bloghome.png'">
               </a>
             </div>
             <div class="right-content">
               <div class="blog-meta-wrapper">
                 <span class="category">${highlightedCategory}</span>
-                <span class="date">${blog.date}</span>
+                <time class="date" datetime="${escapeHtml(blogDateIso(blog.date))}">${escapeHtml(blog.date)}</time>
               </div>
-              <a href="${blog.link}" target="_blank" rel="noopener">
+              <a href="${blogUrl}" target="_blank" rel="noopener">
                 <h4>${highlightedTitle}</h4>
               </a>
-              <p>${highlightedSummary}... <a href="${blog.link}" target="_blank" rel="noopener">${seeMoreText}</a></p>
+              <p>${highlightedSummary}... <a href="${blogUrl}" target="_blank" rel="noopener">${seeMoreText}</a></p>
             </div>
           </div>
         </div>

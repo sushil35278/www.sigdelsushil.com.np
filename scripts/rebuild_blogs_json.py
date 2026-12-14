@@ -10,15 +10,31 @@ def extract_info(html_path):
     with open(html_path, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    title_match = re.search(r'<title>(.*?) \| Sushil Sigdel</title>', content, re.DOTALL)
+    title_match = re.search(r'<title>(.*?) \| Sushil Sigdel(?: Blog)?</title>', content, re.DOTALL)
     summary_match = re.search(r'<meta name="description" content="(.*?)">', content, re.DOTALL)
-    category_match = re.search(r'<span class="category-tag">(.*?)</span>', content, re.DOTALL)
+    category_match = re.search(
+        r'<span class="(?:category-tag|category-badge|category)"[^>]*>(.*?)</span>',
+        content,
+        re.DOTALL,
+    )
     meta_match = re.search(r'<div class="blog-meta-top">[\s\n]*By <strong>(.*?)</strong> \| (.*?)\s*</div>', content, re.DOTALL)
+    if not meta_match:
+        meta_match = re.search(
+            r'<div class="blog-meta">\s*<span>By\s+(.*?)</span>\s*\|\s*<span>(.*?)</span>',
+            content,
+            re.DOTALL,
+        )
     
     # Updated image extraction to handle both inline styles and <img> tags
     image_match = re.search(r'background-image: linear-gradient\(.*?\),\s*url\(\'(.*?)\'\);', content, re.DOTALL)
     if not image_match:
         image_match = re.search(r'<div class="featured-img-wrap">[\s\n]*<img src="(.*?)"', content, re.DOTALL)
+    if not image_match:
+        image_match = re.search(
+            r'<img\b(?=[^>]*class="[^"]*blog-featured-image[^"]*")[^>]*\bsrc="([^"]+)"',
+            content,
+            re.DOTALL,
+        )
     
     if not (title_match and summary_match and category_match and meta_match):
         return None

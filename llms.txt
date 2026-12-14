@@ -1,0 +1,14 @@
+# Sushil Sigdel
+
+> Personal portfolio and technical blog by Sushil Sigdel, a full-stack developer and system engineer based in Matsuyama, Japan.
+
+## Main pages
+
+- [Portfolio](https://sigdelsushil.com.np/)
+- [Japanese portfolio](https://sigdelsushil.com.np/index-ja.html)
+- [Technical blog](https://sigdelsushil.com.np/#blog)
+
+## Article discovery
+
+- [Blog catalog](https://sigdelsushil.com.np/assets/data/blogs.json): recent post titles, summaries, publication dates, and site-root-relative article paths.
+- [XML sitemap](https://sigdelsushil.com.np/sitemap.xml): index of the site's public pages and articles.

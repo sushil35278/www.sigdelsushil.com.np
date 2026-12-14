@@ -9,6 +9,18 @@
     <link rel="canonical" href="https://sigdelsushil.com.np/blog/{{slug}}.html">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Sushil Sigdel">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="{{title}}">
+    <meta property="og:description" content="{{summary}}">
+    <meta property="og:url" content="https://sigdelsushil.com.np/blog/{{slug}}.html">
+    <meta property="og:image" content="{{image_public_url}}">
+    <meta property="article:published_time" content="{{date_iso}}">
+    <meta property="article:section" content="{{category}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{title}}">
+    <meta name="twitter:description" content="{{summary}}">
+    <meta name="twitter:image" content="{{image_public_url}}">
+    <script type="application/ld+json">{{blog_post_json_ld}}</script>
     <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-KHDFS4SM'+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KHDFS4SM');</script>
   <!-- End Google Tag Manager -->
@@ -311,7 +323,7 @@
             <span class="category-tag">{{category}}</span>
             <h1>{{title}}</h1>
             <div class="blog-meta-top">
-                By <strong>{{author}}</strong> | {{date}}
+                By <strong>{{author}}</strong> | <time datetime="{{date_iso}}">{{date}}</time>
             </div>
         </div>
     </section>

@@ -2,560 +2,773 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sigdelsushil.com.np/</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/index-ja.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/privacy-policy.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/terms-of-service.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://sigdelsushil.com.np/sushil_sigdel.pdf</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://sigdelsushil.com.np/Sushil_Sigdel.pdf</loc>
   </url>
   <url>
-    <loc>https://sigdelsushil.com.np/sushil_sigdel_jp.pdf</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://sigdelsushil.com.np/Sushil_Sigdel_jp.pdf</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/2026-devops-debate-platform-engineering-vs-sre-a-symbiotic-evolution-or-a-turf-war.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/autonomous-code-cyber-risk-the-great-developer-security-debate-of-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-attention-why-2026-production-architectures-are-replacing-pure-transformers-with-hybrid-ssms.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-cap-the-eventual-consistency-renaissance-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-centralized-llms-the-2026-shift-to-tiered-local-slms-and-webgpu-orchestration.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-chaos-engineering-why-2026-belongs-to-deterministic-simulation-testing.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-containers-the-2026-architectural-shift-toward-the-webassembly-component-model.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-copilot-the-2026-debate-on-autonomous-code-generation-agents-and-the-evolving-developer-role.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-declarative-gitops-the-2026-shift-to-kernel-level-autonomous-sre.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-edge-hydration-why-local-first-crdt-architectures-are-winning-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-edge-kubernetes-the-2026-shift-to-wasm-native-gitops-in-extreme-environments.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-edge-rendering-why-local-first-web-architectures-are-dividing-engineering-teams-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-envoy-sidecars-why-we-killed-the-telemetry-tax-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-event-driven-chaos-the-2026-shift-to-durable-execution-in-multi-region-cloud-architecture.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-faas-the-2026-debate-on-serverless-native-hyper-abstraction-and-engineering-depth.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-fp8-why-engineering-teams-are-migrating-to-158-bit-ternary-architectures-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-full-stack-hydration-in-2026-why-architecture-teams-are-moving-to-local-first-islands.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-global-consensus-why-2026-is-the-year-of-deterministic-regional-clusters.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-global-consensus-why-2026-is-the-year-we-pivot-to-local-first-crdts.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-hyper-serverless-the-2026-cloud-debate-on-pragmatic-workload-consolidation-for-cost-and-predictability.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-kernel-space-the-2026-sre-transition-from-ebpf-to-wasm-telemetry.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-mega-regions-why-2026-is-the-year-of-sovereign-micro-clouds-and-edge-wasm.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-microservices-the-rise-of-deterministic-cell-based-architectures-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-microservices-why-cell-based-architectures-are-dominating-distributed-systems-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-multi-raft-the-shift-to-invariant-driven-concurrency-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-multi-region-raft-in-2026-the-shift-to-deterministic-state-machine-replication.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-oci-containers-the-webassembly-component-model-in-2026-production-systems.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-opentelemetry-why-ebpf-driven-zero-instrumentation-is-splitting-sre-teams-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-pipelines-why-continuous-state-reconciliation-is-replacing-cicd-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-prompt-engineering-the-rise-of-deterministic-guardrails-in-2026-ai-architectures.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-raft-the-2026-rise-of-physical-time-consensus-in-distributed-systems.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-regions-the-2026-debate-on-cloud-data-sovereignty-zones.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-rest-and-grpc-why-local-first-sync-engines-are-the-most-debated-web-trend-of-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-sboms-the-2026-debate-on-autonomous-policy-enforcement-in-the-software-supply-chain.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-server-components-why-local-first-architecture-is-the-great-2026-web-debate.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-static-pixels-the-hyper-personalization-vs-complexity-debate-in-web-development-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-api-why-2026-is-the-year-of-deterministic-local-inference-l-i-architectures.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-api-why-2026-is-the-year-of-local-model-distillation-and-slms.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-api-why-senior-architects-in-2026-are-decoupling-systems-with-local-speculative-decoding-and-wasm.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-api-why-senior-architects-in-2026-are-migrating-to-local-first-and-wasm-sqlite.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-api-why-senior-architects-in-2026-are-moving-to-webassembly-based-local-slms.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-bearer-token-why-2026-is-the-year-of-deterministic-identity-and-dpop.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-blast-radius-why-cellular-architecture-is-reclaiming-the-cloud-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-bundle-why-2026-is-the-year-of-edge-native-wasm-and-the-death-of-the-heavy-spa.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-api-why-2026-is-the-year-of-deterministic-local-slms-on-webgpu.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-api-why-2026-is-the-year-of-webassembly-based-local-slm-architectures.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-first-dogma-why-2026-is-the-year-of-local-first-enterprise-architecture.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-hub-the-2026-pivot-to-deterministic-edge-orchestration.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-the-2026-battle-between-local-first-crdts-and-edge-state-hydration.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-the-architects-guide-to-local-first-distributed-systems-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-the-local-first-state-debate-in-distributed-systems-for-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-why-local-first-is-the-definitive-web-architecture-of-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-cloud-why-local-first-persistence-is-redefining-distributed-systems-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-container-why-we-are-replacing-docker-with-wasm-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-container-why-webassembly-wasm-micro-vms-are-splitting-cloud-architects-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-control-plane-why-we-are-swapping-multi-region-kubernetes-for-localized-wasi-outposts-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-dashboard-the-rise-of-observability-as-proactive-resilience-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-fetch-loop-why-local-first-is-the-definitive-architecture-of-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-global-cluster-why-cell-based-architectures-are-dominating-cloud-design-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-global-control-plane-why-2026-belongs-to-sovereign-cell-based-architecture.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-global-vpc-why-architectures-in-2026-are-pivoting-to-sovereign-cell-based-topologies.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-hyperscale-why-2026-is-the-year-of-the-sovereign-micro-cloud.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-hyperscaler-the-rise-of-sovereign-cloud-mesh-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-inference-why-2026-is-the-year-of-the-formally-verified-codebase.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-loading-spinner-why-local-first-is-splitting-the-senior-dev-community-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-mega-region-the-rise-of-deterministic-data-sharding-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-mega-region-why-sovereign-cell-based-architectures-are-the-2026-standard.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-password-why-non-human-identity-nhi-is-the-2026-cybersecurity-frontier.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-perimeter-zero-trust-in-the-age-of-hybrid-work-sovereign-cloud-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-pixel-why-2026-is-the-year-of-headless-mobile-and-why-your-ui-skills-are-becoming-technical-debt.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-prompt-why-agentic-ai-workflows-are-the-next-frontier-in-software-engineering.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-region-why-cell-based-architecture-is-the-2026-standard-for-resilience.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-request-response-cycle-why-local-first-persistence-is-the-standard-for-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-saga-pattern-why-durable-execution-is-polarizing-distributed-architecture-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-sbom-why-2026-is-the-year-of-mandatory-runtime-attestation.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-scraping-loop-why-sres-in-2026-are-replacing-prometheus-with-active-ebpf-mitigations.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-the-spinner-why-local-first-architecture-is-the-senior-dev-debate-of-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-vector-why-the-2026-architecture-shift-favors-deterministic-logic-graphs.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-virtual-dom-why-2026-is-the-year-of-deterministic-ui-engineering.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-the-yaml-horizon-why-deterministic-intent-is-replacing-iac-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-unit-testing-the-2026-pivot-to-formally-verified-specifications.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-uptime-the-great-debate-on-sres-expanded-role-in-sustainable-cloud-architectures-for-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-us-east-1-the-rise-of-sovereign-cloud-repatriation-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-yaml-hell-why-sres-are-shifting-to-programmable-wasm-control-planes-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/beyond-yaml-the-rise-of-deterministic-infrastructure-policy-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-zero-trust-the-2026-debate-on-adaptive-trust-and-hyper-contextual-authorization.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/beyond-zero-trust-why-runtime-attestation-is-the-only-security-metric-that-matters-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/cascading-inference-in-2026-why-hybrid-model-routing-is-the-future-of-production-ai.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/cloud-architecture-in-2026-ditching-kubernetes-pods-for-webassembly-micro-runtimes.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/cloud-architecture-in-2026-why-we-are-replacing-oci-containers-with-webassembly-micro-runtimes.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/clouds-great-rebalancing-act-strategic-repatriation-and-the-intelligent-edge-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/consensus-in-the-wild-why-distributed-systems-in-2026-are-abandoning-cross-region-raft.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/cost-optimization-ai-models-edge-vs-cloud.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/data-gravitys-grip-why-2026-sees-a-strategic-retreat-from-true-multi-cloud-for-core-workloads.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/decentralized-identity-in-2026-the-enterprise-readiness-debate-from-poc-to-production.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/ebpf-vs-sidecars-the-2026-battleground-for-microservice-security.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/edge-ai-is-not-what-you-think-the-real-future-of-hyper-personalization-in-mobile-apps-2026-edition.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/edge-vs-core-in-2026-debating-the-stateless-core-stateful-edge-paradox.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/federated-learning-at-scale-the-2026-debate-on-edge-ai-data-sovereignty-and-model-ownership.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/from-llms-to-llrts-navigating-the-rise-of-real-time-generative-ai-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/from-zero-trust-to-deterministic-identity-the-2026-security-shift-every-architect-needs-to-lead.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/hybrid-rendering-the-future-of-web-dev-debating-server-first-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/hydration-is-dead-why-autonomous-orchestrators-are-killing-the-traditional-web-framework-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/identity-fabric-in-2026-why-adaptive-access-control-is-sparking-the-next-big-cybersecurity-debate-for-engineering-leaders.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/kubernetes-cost-management-case-studies.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/local-first-architecture-vs-edge-ssr-in-2026-the-state-management-tug-of-war.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/local-first-crdts-vs-edge-ssr-in-2026-architectural-trade-offs-for-high-availability-web-apps.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/local-first-llms-and-slms-in-2026-the-architectural-shift-away-from-centralized-apis.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/local-first-vs-edge-streaming-the-architectural-battleground-of-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/micro-model-architectures-the-2026-debate-on-scaling-ai-beyond-monoliths.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/microservices-webassembly-performance-benchmarks.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/navigating-the-autonomous-ai-agent-frontier-the-senior-engineering-debate-of-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/neuro-symbolic-ai-in-2026-the-enterprises-path-to-explainable-robust-intelligence.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/platform-engineering-in-2026-the-abstraction-debate-the-future-of-developer-experience.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/platform-engineering-in-2026-the-centralized-cognitive-load-debate.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/post-quantum-cryptography-in-2026-why-senior-architects-are-rejecting-the-lift-and-shift-migration-strategy.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/post-quantum-tls-in-2026-surviving-packet-fragmentation-and-handshake-blowup-in-distributed-systems.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/post-quantum-tls-in-2026-why-ml-kem-is-breaking-microservice-latency-budgets.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/reconciling-granularity-the-2026-debate-on-serverless-monoliths-vs-hyper-granular-microservices.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/rethinking-multi-raft-in-2026-the-rise-of-deterministic-transaction-scheduling.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/software-supply-chain-security-in-2026-the-hard-won-battle-for-trust-and-developer-velocity.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/speculative-cascading-and-edge-slms-in-2026-architecting-past-the-centralized-model-bottleneck.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/speculative-decoding-at-the-edge-why-monolithic-inference-is-failing-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/speculative-decoding-at-the-edge-why-senior-architects-are-decoupling-from-frontier-models-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/sre-as-product-owner-the-2026-debate-over-idp-ownership-and-reliability.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/sre-in-2026-is-it-a-platform-engineering-discipline-or-the-universal-engineering-mindset.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/sre-in-2026-the-critical-debate-on-llm-autonomy-vs-human-judgment-in-incident-response.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/sre-in-2026-the-great-platform-engineering-debate-to-build-or-to-consume.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/sre-in-2026-why-engineering-leaders-are-rejecting-probabilistic-ai-for-deterministic-ebpf-guided-recovery.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/supply-chain-securitys-new-frontier-the-2026-debate-over-verifiable-builds-and-ai-generated-code.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-2026-pivot-why-engineering-leaders-are-moving-from-ai-generated-bloat-to-verifiable-architecture.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-2026-pivot-why-senior-architects-are-moving-from-cloud-first-to-deterministic-local-first-architectures.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-2026-post-quantum-reality-check-mitigating-latency-and-mtu-bloat-in-hybrid-pqc-migrations.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-2026-sovereign-cloud-shift-why-architects-are-decoupling-from-hyperscalers.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-2026-sre-reckoning-why-teams-are-abandoning-non-deterministic-auto-remediation-for-ebpf-control-loops.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-2026-web-architecture-shift-why-engineering-leaders-are-abandoning-server-driven-ui-for-local-first-crdts.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-autonomous-architect-debating-ais-role-in-critical-systems-design-2026-trends.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-autonomous-security-operations-paradox-trust-risk-and-the-human-element-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-cloud-native-mirage-why-local-first-is-the-future-of-real-engineering.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-consistency-conundrum-crdts-and-the-future-of-distributed-state-management-at-the-edge-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-data-dilemma-of-2026-balancing-ubiquitous-telemetry-with-evolving-privacy-mandates.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-data-truth-paradox-event-streams-vs-distributed-transactions-in-2026-architecture-debates.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-centralized-consensus-why-were-abandoning-global-raft-for-deterministic-localism-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-client-hydration-why-senior-architects-are-shifting-to-wasi-edge-components-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-staging-why-engineering-leaders-in-2026-are-pivoting-to-ephemeral-production-shards.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-stateless-edge-why-2026-is-the-year-of-the-durable-actor-mesh.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-api-loop-why-architects-are-moving-to-local-semantic-routing-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-autonomous-agent-why-engineering-leaders-are-shifting-to-compiled-ai-workflows-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-centralized-llm-api-why-2026-is-the-year-of-158-bit-local-inference-on-webassembly.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-loading-spinner-why-local-first-is-the-only-architecture-that-matters.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-microvm-why-wasi-preview-3-is-dividing-cloud-architects-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-monolithic-availability-zone-why-2026-is-the-year-of-functional-cloud-sharding.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-native-vs-cross-platform-debate-welcome-to-the-era-of-unified-abstraction.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-regional-mega-cluster-why-2026-is-the-year-of-state-affine-edge-cells.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-sidecar-and-the-rise-of-kernel-native-sre-devops-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-sidecar-proxy-ebpf-and-wasm-architectures-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-death-of-the-sidecar-why-ebpf-and-wasm-are-redefining-sre-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-the-sidecar-why-we-are-migrating-to-kernel-level-ebpf-service-meshes-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-death-of-unconstrained-agents-why-2026-belongs-to-deterministic-ai-state-machines.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-distributed-control-plane-paradox-re-evaluating-centralization-in-2026s-hyper-distributed-future.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-distributed-monolith-dilemma-rethinking-microservices-in-2026-cloud-architectures.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-edge-ai-paradox-performance-vs-explainability-in-2026-and-beyond.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-edge-native-frontend-debating-web-developments-serverless-first-future-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-end-of-centrality-why-2026-is-the-year-of-deterministic-causal-consistency.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-end-of-persistent-secrets-transitioning-to-attestation-based-security-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-ephemeral-state-dilemma-debating-data-transience-in-serverless-edge-architectures-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-evolving-sre-role-in-2026-from-operational-custodian-to-platform-enablement-engineer-a-debate-on-cognitive-load-and-developer-autonomy.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-federated-cloud-debate-bridging-decentralization-and-control-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-fragmented-reality-of-post-quantum-cryptography-why-ml-kem-is-breaking-real-world-networks-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-generalist-vs-specialist-divide-navigating-developer-careers-in-the-ai-augmented-2026-landscape.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-gfm-vs-slm-divide-navigating-enterprise-ai-strategy-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-2026-state-debate-why-tech-leaders-are-moving-beyond-server-components-to-local-first-crdts.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-ai-architecture-debate-of-2026-monolithic-generalists-vs-federated-specialists.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-api-decoupling-why-local-first-architecture-is-dividing-engineering-teams-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-attestation-divide-securing-the-software-supply-chain-beyond-sca-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-cloud-rebalance-internal-developer-platforms-driving-pragmatic-repatriation-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-code-debt-of-2026-why-senior-architects-are-restricting-ai-agents-with-wasm-based-micro-sandboxes.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-container-de-escalation-why-2026-belongs-to-wasi-based-edge-actors.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-decentralization-debating-security-ownership-in-2026s-cloud-native-world.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-decentralization-why-engineering-leaders-are-abandoning-mega-llm-apis-for-edge-moe-meshes-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-decoupling-data-plane-unbundling-in-distributed-systems-blessing-or-burden-for-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-determinism-pivot-why-engineering-leaders-are-moving-beyond-raw-llm-inference-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-divide-centralized-cloud-ai-vs-federated-edge-intelligence-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-embodiment-debate-ais-future-in-physical-systems-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-firewall-is-dead-why-identity-is-the-only-perimeter-that-matters.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-inference-split-why-engineering-leaders-in-2026-are-ditching-cloud-llms-for-edge-speculative-decoding.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-local-first-debate-of-2026-why-pglite-and-crdts-are-splitting-engineering-teams.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-pendulum-swing-why-your-thick-client-spa-is-becoming-a-liability.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-re-bundling-hybrid-architectures-the-future-of-web-dev-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-re-centralization-navigating-hybrid-rendering-paradigms-in-2026-web-development.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-re-centralization-why-devops-sre-leaders-in-2026-are-debating-developer-autonomy-vs-platform-control.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-re-servering-why-your-10mb-javascript-bundle-is-a-technical-debt-time-bomb.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-rebalancing-are-framework-monoliths-fading-for-a-standards-first-web-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-rebalancing-rethinking-service-granularity-in-2026-beyond-nano-services.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-great-sidecar-debate-of-2026-why-sre-teams-are-replacing-envoy-with-ebpf-ambient-architectures.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-great-unification-why-kotlin-multiplatform-is-redefining-mobile-strategy.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-hyper-distributed-cloud-fabric-rethinking-edge-to-core-architectures-in-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-hyper-distributed-edge-navigating-state-sovereignty-and-serenity-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-intelligent-agent-divide-navigating-the-2026-debate-on-autonomous-ai-deployment.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-invisible-compute-paradox-navigating-the-rise-of-embedded-ai-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-lean-ai-imperative-why-specialized-models-outperform-generalist-giants-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-observability-retraction-why-2026-sre-teams-are-replacing-blanket-telemetry-with-kernel-level-ebpf-sampling.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-ai-sre-realignment-of-2026-deterministic-ebpf-over-autonomous-hallucinations.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-quantum-cryptography-dilemma-why-hybrid-key-exchange-is-choking-constrained-networks-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-quantum-fragmentation-crisis-why-dual-key-tls-13-is-breaking-the-edge-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-quantum-fragmentation-crisis-why-ml-kem-is-breaking-our-networks-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-quantum-migration-debt-why-2026-is-the-year-of-crypto-agility.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-post-quantum-tax-inside-the-2026-battle-over-ml-kem-and-packet-fragmentation.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-pqc-hangover-why-ml-kem-is-breaking-high-throughput-pipelines-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-pragmatic-repatriation-architecting-for-a-hybrid-cloud-reality-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-pragmatic-shift-why-crdts-are-dominating-distributed-state-debates-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-quantum-countdown-engineering-for-post-quantum-cryptography.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-quantum-cryptography-crossroads-why-engineering-leaders-are-debating-our-digital-future-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-rise-of-adversarial-statecraft-in-2026-a-cybersecurity-dilemma-for-developers.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-shifting-sands-of-frontend-rethinking-component-state-management-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-sidecar-tax-is-too-high-why-sres-are-migrating-to-ebpf-ambient-meshes-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-slm-ascendancy-optimizing-for-practical-ai-in-2026s-enterprise-landscape.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-state-of-temporal-consistency-in-2026-navigating-eventual-consistencys-evolving-landscape.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-stateful-serverless-paradox-why-distributed-transactions-are-back-on-the-table-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-strategic-cloud-recalibration-why-2026-sees-architects-debating-workload-repatriation.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-ubiquitous-data-plane-navigating-state-and-data-gravity-in-multi-cloud-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-unseen-cost-bridging-the-generative-ai-productivity-gap-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-unseen-cost-of-distributed-observability-architecting-for-clarity-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/the-zero-trust-pivot-securing-the-human-layer-against-generative-ai-threats.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/wasm-component-model-vs-containers-the-2026-cloud-edge-architecture-debate.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/wasm-components-vs-microvms-the-great-cloud-execution-debate-of-2026.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/wasm-components-vs-oci-containers-the-architectural-battleground-of-2026.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/wasm-in-the-cloud-the-serverless-runtime-debate-defining-2026s-architecture-future.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/why-high-throughput-distributed-systems-are-retiring-multi-raft-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/why-senior-architects-in-2026-are-replacing-autonomous-agents-with-deterministic-state-machines.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/why-we-abandoned-global-active-active-the-rise-of-cell-based-architecture-in-2026.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/why-we-are-abandoning-centralized-cloud-databases-in-2026-the-rise-of-sovereign-cell-architecture.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/zero-day-resilience-in-2026-why-shift-left-is-failing-and-how-runtime-ephemerality-saves-us.html</loc>
+  </url>
+  <url>
+    <loc>https://sigdelsushil.com.np/blog/zero-trust-at-the-kernel-why-2026-engineering-leaders-are-replacing-sidecars-with-ebpf.html</loc>
   </url>
   <url>
     <loc>https://sigdelsushil.com.np/blog/zero-trust-security-roi-remote-teams.html</loc>
-    <lastmod>2026-06-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
 </urlset>
