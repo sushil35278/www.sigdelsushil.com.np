@@ -1,5 +1,17 @@
 [
   {
+    "category": "DevOps & SRE",
+    "title": "Architecture Decision: Managing Secrets Injection in Kubernetes via Sidecar vs. CSI Driver",
+    "summary": "This architectural breakdown analyzes the trade-offs between Kubernetes CSI Secret Store drivers and sidecar container injectors for retrieving external secrets. We examine security posture, resource overhead, and operational complexity to establish a definitive decision framework.",
+    "date": "15 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-managing-secrets-injection-in-kubernetes-via-sidecar-vs-csi-driver",
+    "image": "/assets/images/blog-covers/architecture-decision-managing-secrets-injection-in-kubernetes-via-sidecar-vs-csi-driver.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-managing-secrets-injection-in-kubernetes-via-sidecar-vs-csi-driver.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Migrating a Stateful Stream Processor from Local RocksDB to Tiered Remote Storage Without Downtime",
     "summary": "Learn a rigorous playbook for migrating stateful stream processing applications from local RocksDB instances to tiered remote storage. This guide covers pre-migration readiness, phased dual-writes, strict rollback criteria, and operational risk mitigation.",
@@ -1185,18 +1197,6 @@
     "slug": "the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization",
     "isPopular": false,
     "link": "blog/the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization.html",
-    "id": 101
-  },
-  {
-    "category": "Cloud Architecture",
-    "title": "The Sovereign Mesh: Why 2026 is the Year We Abandon Centralized Cloud Regions",
-    "summary": "As data sovereignty laws tighten and latency requirements hit sub-10ms thresholds, the era of the 'Global Region' is ending. Learn how senior architects are leveraging Ephemeral Regionalism and Wasm-based orchestration to navigate the fragmented cloud landscape of 2026.",
-    "date": "04 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions.svg?v=2",
-    "slug": "the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions",
-    "isPopular": false,
-    "link": "blog/the-sovereign-mesh-why-2026-is-the-year-we-abandon-centralized-cloud-regions.html",
     "id": 101
   }
 ]
