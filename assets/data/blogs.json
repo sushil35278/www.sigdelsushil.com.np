@@ -1,5 +1,17 @@
 [
   {
+    "category": "Web Development",
+    "title": "Migrating from Client-Side Hydration to React Server Components: A Data-Driven Playbook",
+    "summary": "This article outlines a systematic approach for migrating existing Next.js applications from client-side hydration to React Server Components (RSC). It provides a decision framework for component partitioning, strategy for incremental adoption, and operational metrics to validate performance improvements.",
+    "date": "16 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "migrating-from-client-side-hydration-to-react-server-components-a-data-driven-playbook",
+    "image": "/assets/images/blog-covers/migrating-from-client-side-hydration-to-react-server-components-a-data-driven-playbook.svg?v=2",
+    "isPopular": false,
+    "link": "blog/migrating-from-client-side-hydration-to-react-server-components-a-data-driven-playbook.html",
+    "id": 101
+  },
+  {
     "category": "DevOps & SRE",
     "title": "Architecture Decision: Managing Secrets Injection in Kubernetes via Sidecar vs. CSI Driver",
     "summary": "This architectural breakdown analyzes the trade-offs between Kubernetes CSI Secret Store drivers and sidecar container injectors for retrieving external secrets. We examine security posture, resource overhead, and operational complexity to establish a definitive decision framework.",
@@ -1185,18 +1197,6 @@
     "slug": "the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise",
     "isPopular": false,
     "link": "blog/the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise.html",
-    "id": 101
-  },
-  {
-    "category": "Cloud Architecture",
-    "title": "The Cloud Native Architecture Debate of 2026: Hyper-Specialization vs. Standardized Generalization",
-    "summary": "As cloud-native architectures mature, engineering leaders face a critical architectural fork: embracing vendor-specific, hyper-specialized services for peak performance or championing generalized, portable platforms for flexibility. This post dives into the heated debate, examining the strategic implications for businesses navigating the complex cloud landscape in 2026.",
-    "date": "05 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization.svg?v=2",
-    "slug": "the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization",
-    "isPopular": false,
-    "link": "blog/the-cloud-native-architecture-debate-of-2026-hyper-specialization-vs-standardized-generalization.html",
     "id": 101
   }
 ]
