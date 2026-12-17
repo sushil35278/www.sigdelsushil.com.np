@@ -1,5 +1,17 @@
 [
   {
+    "category": "Distributed Systems",
+    "title": "Architecture Decision: Synchronizing PostgreSQL to Elasticsearch — Dual-Writing vs. Transactional Outbox vs. Change Data Capture",
+    "summary": "Synchronizing relational database state to an external search index requires balancing write latency, data consistency, and system complexity. This architecture decision evaluates direct dual-writing, the transactional outbox pattern, and log-based Change Data Capture (CDC) to eliminate data drift between PostgreSQL and Elasticsearch.",
+    "date": "17 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-synchronizing-postgresql-to-elasticsearch-dual-writing-vs-transactional-outbox-vs-change-data-capture",
+    "image": "/assets/images/blog-covers/architecture-decision-synchronizing-postgresql-to-elasticsearch-dual-writing-vs-transactional-outbox-vs-change-data-capture.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-synchronizing-postgresql-to-elasticsearch-dual-writing-vs-transactional-outbox-vs-change-data-capture.html",
+    "id": 101
+  },
+  {
     "category": "Web Development",
     "title": "Migrating from Client-Side Hydration to React Server Components: A Data-Driven Playbook",
     "summary": "This article outlines a systematic approach for migrating existing Next.js applications from client-side hydration to React Server Components (RSC). It provides a decision framework for component partitioning, strategy for incremental adoption, and operational metrics to validate performance improvements.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms",
     "isPopular": false,
     "link": "blog/beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "The Observability Triad: Navigating the 2026 Debate Between Platform Engineering, FinOps, and Security's Rise",
-    "summary": "As systems grow more complex and distributed, senior engineers are grappling with a new 'Observability Triad' in 2026: Platform Engineering, FinOps, and Security. This post dives into the intensifying debate about how these disciplines intersect, diverge, and ultimately, how they must converge for robust and efficient operations.",
-    "date": "06 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise.svg?v=2",
-    "slug": "the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise",
-    "isPopular": false,
-    "link": "blog/the-observability-triad-navigating-the-2026-debate-between-platform-engineering-finops-and-securitys-rise.html",
     "id": 101
   }
 ]
