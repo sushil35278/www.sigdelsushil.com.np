@@ -1,5 +1,17 @@
 [
   {
+    "category": "AI & Machine Learning",
+    "title": "Architecture Decision: Choosing a Retrieval Strategy for RAG — Sparse BM25 vs. Dense Vector Embeddings vs. Hybrid Search",
+    "summary": "An in-depth architectural evaluation of retrieval strategies for Retrieval-Augmented Generation (RAG) systems. We compare sparse lexical matching, dense vector embeddings, and hybrid configurations to help engineers optimize precision, recall, and infrastructure complexity.",
+    "date": "18 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-choosing-a-retrieval-strategy-for-rag-sparse-bm25-vs-dense-vector-embeddings-vs-hybrid-search",
+    "image": "/assets/images/blog-covers/architecture-decision-choosing-a-retrieval-strategy-for-rag-sparse-bm25-vs-dense-vector-embeddings-vs-hybrid-search.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-choosing-a-retrieval-strategy-for-rag-sparse-bm25-vs-dense-vector-embeddings-vs-hybrid-search.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Architecture Decision: Synchronizing PostgreSQL to Elasticsearch — Dual-Writing vs. Transactional Outbox vs. Change Data Capture",
     "summary": "Synchronizing relational database state to an external search index requires balancing write latency, data consistency, and system complexity. This architecture decision evaluates direct dual-writing, the transactional outbox pattern, and log-based Change Data Capture (CDC) to eliminate data drift between PostgreSQL and Elasticsearch.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures",
     "isPopular": false,
     "link": "blog/beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "Beyond the ReAct Illusion: Why 2026 Architecture Favors Deterministic State Machines for LLMs",
-    "summary": "As engineering organizations abandon unpredictable autonomous agent loops due to cascading state drift and latency inflation, 2026 has cemented a structural shift toward deterministic finite-state orchestration. Drawing on distributed systems deployments from Tokyo to Kathmandu, this analysis explains why verifiable state machines paired with constrained sampling are replacing pure agentic loops.",
-    "date": "07 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms.svg?v=2",
-    "slug": "beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms",
-    "isPopular": false,
-    "link": "blog/beyond-the-react-illusion-why-2026-architecture-favors-deterministic-state-machines-for-llms.html",
     "id": 101
   }
 ]
