@@ -1,5 +1,17 @@
 [
   {
+    "category": "DevOps & SRE",
+    "title": "Implementing Graceful Shutdowns for Long-Running Background Jobs",
+    "summary": "This guide details how to implement robust graceful shutdown procedures for background jobs that process lengthy tasks, ensuring data integrity and minimizing operational disruption. It covers prerequisite considerations, step-by-step implementation with a Python example, testing strategies, and essential production safeguards.",
+    "date": "19 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "implementing-graceful-shutdowns-for-long-running-background-jobs",
+    "image": "/assets/images/blog-covers/implementing-graceful-shutdowns-for-long-running-background-jobs.svg?v=2",
+    "isPopular": false,
+    "link": "blog/implementing-graceful-shutdowns-for-long-running-background-jobs.html",
+    "id": 101
+  },
+  {
     "category": "AI & Machine Learning",
     "title": "Architecture Decision: Choosing a Retrieval Strategy for RAG — Sparse BM25 vs. Dense Vector Embeddings vs. Hybrid Search",
     "summary": "An in-depth architectural evaluation of retrieval strategies for Retrieval-Augmented Generation (RAG) systems. We compare sparse lexical matching, dense vector embeddings, and hybrid configurations to help engineers optimize precision, recall, and infrastructure complexity.",
@@ -1185,18 +1197,6 @@
     "slug": "the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026",
     "isPopular": false,
     "link": "blog/the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "Beyond Probabilistic Guesswork: The 2026 Shift Toward Verifiable Neuro-Symbolic Architectures",
-    "summary": "As we move past the era of large-scale LLM experimentation, senior architects are grappling with the 'Reliability Gap.' This post explores how merging symbolic logic with neural networks is solving the non-determinism crisis in mission-critical systems.",
-    "date": "08 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures.svg?v=2",
-    "slug": "beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures",
-    "isPopular": false,
-    "link": "blog/beyond-probabilistic-guesswork-the-2026-shift-toward-verifiable-neuro-symbolic-architectures.html",
     "id": 101
   }
 ]
