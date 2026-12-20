@@ -1,5 +1,17 @@
 [
   {
+    "category": "Web Development",
+    "title": "Critical Comparison: Server-Side Rendering Strategies for Progressive Web Apps",
+    "summary": "This article critically compares Server-Side Rendering (SSR) strategies for Progressive Web Apps (PWAs), focusing on Node.js-based frameworks like Next.js and Nuxt.js. We analyze trade-offs in terms of initial load performance, SEO, development complexity, and runtime behavior under various workloads.",
+    "date": "20 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "critical-comparison-server-side-rendering-strategies-for-progressive-web-apps",
+    "image": "/assets/images/blog-covers/critical-comparison-server-side-rendering-strategies-for-progressive-web-apps.svg?v=2",
+    "isPopular": false,
+    "link": "blog/critical-comparison-server-side-rendering-strategies-for-progressive-web-apps.html",
+    "id": 101
+  },
+  {
     "category": "DevOps & SRE",
     "title": "Implementing Graceful Shutdowns for Long-Running Background Jobs",
     "summary": "This guide details how to implement robust graceful shutdown procedures for background jobs that process lengthy tasks, ensuring data integrity and minimizing operational disruption. It covers prerequisite considerations, step-by-step implementation with a Python example, testing strategies, and essential production safeguards.",
@@ -1185,18 +1197,6 @@
     "slug": "platform-engineering-in-2026-the-centralized-cognitive-load-debate",
     "isPopular": false,
     "link": "blog/platform-engineering-in-2026-the-centralized-cognitive-load-debate.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "The Rise of Autonomous SRE: Are We Liberating Engineers or Eroding Expertise in 2026?",
-    "summary": "The promise of autonomous SRE agents to solve incident fatigue and system complexity is compelling. But as we navigate 2026, a critical debate is intensifying: are these advanced systems truly empowering our engineering teams, or are we risking the erosion of fundamental SRE expertise and introducing new forms of operational opacity?",
-    "date": "09 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026.svg?v=2",
-    "slug": "the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026",
-    "isPopular": false,
-    "link": "blog/the-rise-of-autonomous-sre-are-we-liberating-engineers-or-eroding-expertise-in-2026.html",
     "id": 101
   }
 ]
