@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cybersecurity",
+    "title": "Architecture Decision: Choosing a Mutual TLS (mTLS) Certificate Revocation Mechanism in Cloud-Native Microservices",
+    "summary": "An analysis of architectural trade-offs for checking certificate revocation in zero-trust microservice meshes, evaluating CRLs, OCSP, and OCSP Stapling under high-throughput constraints.",
+    "date": "21 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-choosing-a-mutual-tls-mtls-certificate-revocation-mechanism-in-cloud-native-microservices",
+    "image": "/assets/images/blog-covers/architecture-decision-choosing-a-mutual-tls-mtls-certificate-revocation-mechanism-in-cloud-native-microservices.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-choosing-a-mutual-tls-mtls-certificate-revocation-mechanism-in-cloud-native-microservices.html",
+    "id": 101
+  },
+  {
     "category": "Web Development",
     "title": "Critical Comparison: Server-Side Rendering Strategies for Progressive Web Apps",
     "summary": "This article critically compares Server-Side Rendering (SSR) strategies for Progressive Web Apps (PWAs), focusing on Node.js-based frameworks like Next.js and Nuxt.js. We analyze trade-offs in terms of initial load performance, SEO, development complexity, and runtime behavior under various workloads.",
@@ -1185,18 +1197,6 @@
     "slug": "the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop",
     "isPopular": false,
     "link": "blog/the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "Platform Engineering in 2026: The Centralized Cognitive Load Debate",
-    "summary": "In 2026, Platform Engineering has matured, but it's sparking a critical debate: how much centralization is too much? This post explores the tension between reducing developer cognitive load through opinionated platforms and preserving the autonomy crucial for innovation, drawing on real-world lessons and looking ahead to the future.",
-    "date": "10 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/platform-engineering-in-2026-the-centralized-cognitive-load-debate.svg?v=2",
-    "slug": "platform-engineering-in-2026-the-centralized-cognitive-load-debate",
-    "isPopular": false,
-    "link": "blog/platform-engineering-in-2026-the-centralized-cognitive-load-debate.html",
     "id": 101
   }
 ]
