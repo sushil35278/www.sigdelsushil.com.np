@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "The Nuances of Cloud Function Cold Starts: Understanding and Mitigating Latency",
+    "summary": "This technical explainer delves into the phenomenon of 'cold starts' in serverless cloud functions. We define what they are, explain their underlying mechanics, address common misunderstandings, and provide practical strategies for identification and mitigation in cloud architectures.",
+    "date": "22 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "the-nuances-of-cloud-function-cold-starts-understanding-and-mitigating-latency",
+    "image": "/assets/images/blog-covers/the-nuances-of-cloud-function-cold-starts-understanding-and-mitigating-latency.svg?v=2",
+    "isPopular": false,
+    "link": "blog/the-nuances-of-cloud-function-cold-starts-understanding-and-mitigating-latency.html",
+    "id": 101
+  },
+  {
     "category": "Cybersecurity",
     "title": "Architecture Decision: Choosing a Mutual TLS (mTLS) Certificate Revocation Mechanism in Cloud-Native Microservices",
     "summary": "An analysis of architectural trade-offs for checking certificate revocation in zero-trust microservice meshes, evaluating CRLs, OCSP, and OCSP Stapling under high-throughput constraints.",
@@ -1185,18 +1197,6 @@
     "slug": "the-2026-sre-reckoning-why-teams-are-abandoning-non-deterministic-auto-remediation-for-ebpf-control-loops",
     "isPopular": false,
     "link": "blog/the-2026-sre-reckoning-why-teams-are-abandoning-non-deterministic-auto-remediation-for-ebpf-control-loops.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "The 2026 DevOps & SRE Debate: Autonomous Operations vs. Human-in-the-Loop",
-    "summary": "In 2026, engineering leaders are grappling with a pivotal question: how much autonomy should our operational systems possess? This post dives into the heated debate surrounding Autonomous Operations, exploring the promises of efficiency against the critical need for human oversight and ethical guardrails in our increasingly complex infrastructure.",
-    "date": "11 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop.svg?v=2",
-    "slug": "the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop",
-    "isPopular": false,
-    "link": "blog/the-2026-devops-sre-debate-autonomous-operations-vs-human-in-the-loop.html",
     "id": 101
   }
 ]
