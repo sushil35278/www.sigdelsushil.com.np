@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "Implementation Guide: Resilient Cloud Function Invocation with Dead-Letter Queues",
+    "summary": "This guide details how to implement robust error handling for cloud functions by leveraging dead-letter queues (DLQs). Learn how to configure DLQs to capture undeliverable function invocations, enabling effective debugging and recovery strategies for asynchronous event processing.",
+    "date": "24 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "implementation-guide-resilient-cloud-function-invocation-with-dead-letter-queues",
+    "image": "/assets/images/blog-covers/implementation-guide-resilient-cloud-function-invocation-with-dead-letter-queues.svg?v=2",
+    "isPopular": false,
+    "link": "blog/implementation-guide-resilient-cloud-function-invocation-with-dead-letter-queues.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Clock Synchronization in Distributed Databases: Logical vs. Physical vs. Hybrid Clocks",
     "summary": "This article evaluates the trade-offs between Lamport Timestamps, TrueTime, and Hybrid Logical Clocks when ordering concurrent events in distributed systems. It provides a decision framework for engineers choosing a consistency model based on network latency sensitivity and causal ordering requirements.",
@@ -1185,18 +1197,6 @@
     "slug": "the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026",
     "isPopular": false,
     "link": "blog/the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "Beyond Envoy Sidecars: Why We Killed the Telemetry Tax in 2026",
-    "summary": "Injecting proxies into every pod seemed harmless until fleets scaled to tens of thousands of microservices, consuming up to 25% of baseline cluster compute. In 2026, high-throughput architectures are ripping out the sidecar pattern in favor of ambient kernel-level eBPF routing and continuous profiling.",
-    "date": "13 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-envoy-sidecars-why-we-killed-the-telemetry-tax-in-2026.svg?v=2",
-    "slug": "beyond-envoy-sidecars-why-we-killed-the-telemetry-tax-in-2026",
-    "isPopular": false,
-    "link": "blog/beyond-envoy-sidecars-why-we-killed-the-telemetry-tax-in-2026.html",
     "id": 101
   }
 ]
