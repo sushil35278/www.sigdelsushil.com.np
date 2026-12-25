@@ -1,5 +1,17 @@
 [
   {
+    "category": "Distributed Systems",
+    "title": "Critical Comparison: Optimistic Concurrency Control vs. Pessimistic Locking in High-Contention Microservices",
+    "summary": "An architectural breakdown comparing Optimistic Concurrency Control (OCC) and Pessimistic Locking under high-contention database workloads. Engineers will learn how row-level locks and version-based state checks alter throughput, latency distribution, and failure modes.",
+    "date": "25 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "critical-comparison-optimistic-concurrency-control-vs-pessimistic-locking-in-high-contention-microservices",
+    "image": "/assets/images/blog-covers/critical-comparison-optimistic-concurrency-control-vs-pessimistic-locking-in-high-contention-microservices.svg?v=2",
+    "isPopular": false,
+    "link": "blog/critical-comparison-optimistic-concurrency-control-vs-pessimistic-locking-in-high-contention-microservices.html",
+    "id": 101
+  },
+  {
     "category": "Cloud Architecture",
     "title": "Implementation Guide: Resilient Cloud Function Invocation with Dead-Letter Queues",
     "summary": "This guide details how to implement robust error handling for cloud functions by leveraging dead-letter queues (DLQs). Learn how to configure DLQs to capture undeliverable function invocations, enabling effective debugging and recovery strategies for asynchronous event processing.",
@@ -1185,18 +1197,6 @@
     "slug": "the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard",
     "isPopular": false,
     "link": "blog/the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard.html",
-    "id": 101
-  },
-  {
-    "category": "Web Development",
-    "title": "The Great Runtime Divorce: Why Senior Architects are Moving Beyond the V8 Monopoly in 2026",
-    "summary": "As we hit the physical limits of JIT optimization, 2026 has become the year of the 'Binary-First' web. We explore why engineering leaders are shifting from JavaScript-heavy SPAs to Wasm-native Extensible Web Components (EWC) to solve the latency and resilience crisis.",
-    "date": "14 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026.svg?v=2",
-    "slug": "the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026",
-    "isPopular": false,
-    "link": "blog/the-great-runtime-divorce-why-senior-architects-are-moving-beyond-the-v8-monopoly-in-2026.html",
     "id": 101
   }
 ]
