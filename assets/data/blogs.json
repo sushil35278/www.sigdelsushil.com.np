@@ -1,6 +1,18 @@
 [
   {
     "category": "Distributed Systems",
+    "title": "Implementation Guide: Strategies for Idempotent API Updates in Distributed Systems",
+    "summary": "This guide explores the critical problem of ensuring idempotent API updates in distributed systems, where concurrent requests or network retries can lead to unintended side effects. We will cover prerequisite considerations, practical implementation steps with a Go code example, testing methodologies, and essential production safeguards.",
+    "date": "26 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "implementation-guide-strategies-for-idempotent-api-updates-in-distributed-systems",
+    "image": "/assets/images/blog-covers/implementation-guide-strategies-for-idempotent-api-updates-in-distributed-systems.svg?v=2",
+    "isPopular": false,
+    "link": "blog/implementation-guide-strategies-for-idempotent-api-updates-in-distributed-systems.html",
+    "id": 101
+  },
+  {
+    "category": "Distributed Systems",
     "title": "Critical Comparison: Optimistic Concurrency Control vs. Pessimistic Locking in High-Contention Microservices",
     "summary": "An architectural breakdown comparing Optimistic Concurrency Control (OCC) and Pessimistic Locking under high-contention database workloads. Engineers will learn how row-level locks and version-based state checks alter throughput, latency distribution, and failure modes.",
     "date": "25 December 2026",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments",
     "isPopular": false,
     "link": "blog/beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments.html",
-    "id": 101
-  },
-  {
-    "category": "Distributed Systems",
-    "title": "The Death of Global Linearizability: Why Geo-Local Partitioning is the 2026 Architecture Standard",
-    "summary": "As data sovereignty laws tighten and edge computing matures, senior architects are moving away from global consensus models. This post explores why the industry is shifting toward 'Local-First' distributed systems that prioritize regional survivability over total global consistency.",
-    "date": "15 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard.svg?v=2",
-    "slug": "the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard",
-    "isPopular": false,
-    "link": "blog/the-death-of-global-linearizability-why-geo-local-partitioning-is-the-2026-architecture-standard.html",
     "id": 101
   }
 ]
