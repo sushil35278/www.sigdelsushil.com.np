@@ -1,5 +1,17 @@
 [
   {
+    "category": "Web Development",
+    "title": "Implementation Guide: Preventing Duplicate Form Submissions via Cryptographic Idempotency Keys in Single-Page Applications",
+    "summary": "Learn how to eliminate accidental duplicate form submissions in SPAs by generating client-side cryptographic idempotency keys and enforcing server-side state locks. This guide covers architecture requirements, a TypeScript implementation, and integration testing strategies.",
+    "date": "27 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "implementation-guide-preventing-duplicate-form-submissions-via-cryptographic-idempotency-keys-in-single-page-applications",
+    "image": "/assets/images/blog-covers/implementation-guide-preventing-duplicate-form-submissions-via-cryptographic-idempotency-keys-in-single-page-applications.svg?v=2",
+    "isPopular": false,
+    "link": "blog/implementation-guide-preventing-duplicate-form-submissions-via-cryptographic-idempotency-keys-in-single-page-applications.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Implementation Guide: Strategies for Idempotent API Updates in Distributed Systems",
     "summary": "This guide explores the critical problem of ensuring idempotent API updates in distributed systems, where concurrent requests or network retries can lead to unintended side effects. We will cover prerequisite considerations, practical implementation steps with a Go code example, testing methodologies, and essential production safeguards.",
@@ -1185,18 +1197,6 @@
     "slug": "confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders",
     "isPopular": false,
     "link": "blog/confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders.html",
-    "id": 101
-  },
-  {
-    "category": "Software Engineering",
-    "title": "Beyond Infrastructure as Code: The 2026 Shift Toward Deterministic Contextual Environments",
-    "summary": "As LLM agents now contribute nearly 45% of production code, the industry is shifting from managing infrastructure to managing 'Contextual State.' This post explores why traditional CI/CD is failing and how a new era of deterministic environments is emerging to solve the agentic drift problem.",
-    "date": "16 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments.svg?v=2",
-    "slug": "beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments",
-    "isPopular": false,
-    "link": "blog/beyond-infrastructure-as-code-the-2026-shift-toward-deterministic-contextual-environments.html",
     "id": 101
   }
 ]
