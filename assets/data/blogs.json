@@ -1,6 +1,18 @@
 [
   {
     "category": "Web Development",
+    "title": "Migration Playbook: Transitioning Legacy REST Endpoints to GraphQL Without Breaking Clients",
+    "summary": "Learn how to systematically migrate legacy REST API endpoints to a unified GraphQL schema using an incremental schema-stitching and facade pattern. This guide details readiness checks, zero-downtime routing strategies, rollback criteria, and operational verification.",
+    "date": "28 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "migration-playbook-transitioning-legacy-rest-endpoints-to-graphql-without-breaking-clients",
+    "image": "/assets/images/blog-covers/migration-playbook-transitioning-legacy-rest-endpoints-to-graphql-without-breaking-clients.svg?v=2",
+    "isPopular": false,
+    "link": "blog/migration-playbook-transitioning-legacy-rest-endpoints-to-graphql-without-breaking-clients.html",
+    "id": 101
+  },
+  {
+    "category": "Web Development",
     "title": "Implementation Guide: Preventing Duplicate Form Submissions via Cryptographic Idempotency Keys in Single-Page Applications",
     "summary": "Learn how to eliminate accidental duplicate form submissions in SPAs by generating client-side cryptographic idempotency keys and enforcing server-side state locks. This guide covers architecture requirements, a TypeScript implementation, and integration testing strategies.",
     "date": "27 December 2026",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026",
     "isPopular": false,
     "link": "blog/beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Cybersecurity",
-    "title": "Confidential Computing in 2026: Navigating the Data Sovereignty Paradox for Architects and Engineering Leaders",
-    "summary": "In 2026, Confidential Computing promises unprecedented data protection, even from cloud providers. Yet, its adoption sparks heated debate among senior developers and architects: does true data sovereignty exist when processing happens in a black box, regardless of geography? We delve into the architectural challenges and the philosophical shift required to leverage this powerful, yet complex, technology.",
-    "date": "17 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders.svg?v=2",
-    "slug": "confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders",
-    "isPopular": false,
-    "link": "blog/confidential-computing-in-2026-navigating-the-data-sovereignty-paradox-for-architects-and-engineering-leaders.html",
     "id": 101
   }
 ]
