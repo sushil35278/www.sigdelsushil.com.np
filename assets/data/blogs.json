@@ -1,5 +1,17 @@
 [
   {
+    "category": "Software Engineering",
+    "title": "The Pitfalls of Naive `String.Intern()` in Concurrent .NET Applications",
+    "summary": "This article dissects the common misunderstanding and misuse of `String.Intern()` within concurrent .NET environments. It details the internal mechanics, potential deadlocks, and performance regressions that arise from its incorrect application, offering safer alternatives.",
+    "date": "29 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "the-pitfalls-of-naive-stringintern-in-concurrent-net-applications",
+    "image": "/assets/images/blog-covers/the-pitfalls-of-naive-stringintern-in-concurrent-net-applications.svg?v=2",
+    "isPopular": false,
+    "link": "blog/the-pitfalls-of-naive-stringintern-in-concurrent-net-applications.html",
+    "id": 101
+  },
+  {
     "category": "Web Development",
     "title": "Migration Playbook: Transitioning Legacy REST Endpoints to GraphQL Without Breaking Clients",
     "summary": "Learn how to systematically migrate legacy REST API endpoints to a unified GraphQL schema using an incremental schema-stitching and facade pattern. This guide details readiness checks, zero-downtime routing strategies, rollback criteria, and operational verification.",
@@ -1185,18 +1197,6 @@
     "slug": "the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence",
     "isPopular": false,
     "link": "blog/the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence.html",
-    "id": 101
-  },
-  {
-    "category": "Web Development",
-    "title": "Beyond the Edge: Why Senior Architects are Moving the Backend to the Browser in 2026",
-    "summary": "As cloud egress costs skyrocket and user expectations for zero-latency reach a breaking point, the industry is pivoting toward 'Local-First' architectures. We analyze the shift from server-side rendering to client-side runtimes and why your next backend might actually live in the user's browser.",
-    "date": "18 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026.svg?v=2",
-    "slug": "beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026",
-    "isPopular": false,
-    "link": "blog/beyond-the-edge-why-senior-architects-are-moving-the-backend-to-the-browser-in-2026.html",
     "id": 101
   }
 ]
