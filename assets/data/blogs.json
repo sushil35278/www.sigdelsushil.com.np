@@ -1,5 +1,17 @@
 [
   {
+    "category": "AI & Machine Learning",
+    "title": "Implementation Guide: Dynamic Batching and Continuous Concurrency Control for High-Throughput LLM Inference",
+    "summary": "Learn how to implement continuous batching for Large Language Model inference to maximize GPU utilization and minimize latency. This guide covers core prerequisites, a working Python simulation, verification tests, and production safeguards.",
+    "date": "30 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "implementation-guide-dynamic-batching-and-continuous-concurrency-control-for-high-throughput-llm-inference",
+    "image": "/assets/images/blog-covers/implementation-guide-dynamic-batching-and-continuous-concurrency-control-for-high-throughput-llm-inference.svg?v=2",
+    "isPopular": false,
+    "link": "blog/implementation-guide-dynamic-batching-and-continuous-concurrency-control-for-high-throughput-llm-inference.html",
+    "id": 101
+  },
+  {
     "category": "Software Engineering",
     "title": "The Pitfalls of Naive `String.Intern()` in Concurrent .NET Applications",
     "summary": "This article dissects the common misunderstanding and misuse of `String.Intern()` within concurrent .NET environments. It details the internal mechanics, potential deadlocks, and performance regressions that arise from its incorrect application, offering safer alternatives.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026",
     "isPopular": false,
     "link": "blog/beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "The Inference Budget: Why 2026 Is the Year of 1-Bit LLMs and Local-First Intelligence",
-    "summary": "As the industry moves past the 'bigger is better' era of 2024, senior architects are debating the shift toward 1-bit quantization and localized inference. This post explores how sub-7B models are outperforming giants in specialized tasks across global infrastructure gaps.",
-    "date": "19 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence.svg?v=2",
-    "slug": "the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence",
-    "isPopular": false,
-    "link": "blog/the-inference-budget-why-2026-is-the-year-of-1-bit-llms-and-local-first-intelligence.html",
     "id": 101
   }
 ]
