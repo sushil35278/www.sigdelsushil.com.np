@@ -1,5 +1,17 @@
 [
   {
+    "category": "Distributed Systems",
+    "title": "Architecture Decision: Choosing a Distributed Lock Manager Strategy in Kubernetes",
+    "summary": "Examines the trade-offs between Redis Redlock, etcd native leases, and PostgreSQL Advisory Locks for coordinating exclusive access across distributed microservices. Includes a comparative evaluation matrix and failure-mode analysis.",
+    "date": "31 December 2026",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-choosing-a-distributed-lock-manager-strategy-in-kubernetes",
+    "image": "/assets/images/blog-covers/architecture-decision-choosing-a-distributed-lock-manager-strategy-in-kubernetes.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-choosing-a-distributed-lock-manager-strategy-in-kubernetes.html",
+    "id": 101
+  },
+  {
     "category": "AI & Machine Learning",
     "title": "Implementation Guide: Dynamic Batching and Continuous Concurrency Control for High-Throughput LLM Inference",
     "summary": "Learn how to implement continuous batching for Large Language Model inference to maximize GPU utilization and minimize latency. This guide covers core prerequisites, a working Python simulation, verification tests, and production safeguards.",
@@ -1185,18 +1197,6 @@
     "slug": "the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026",
     "isPopular": false,
     "link": "blog/the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "AI & Machine Learning",
-    "title": "Beyond Prompt Engineering: The Rise of Compiled LLM Pipelines in 2026",
-    "summary": "As engineering leaders transition from raw API wrapper patterns to deterministic systems, the debate has shifted to compiled AI pipelines. Explore how declarative LLM architectures are solving reliability issues from industrial Tokyo to off-grid Nepal.",
-    "date": "20 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026.svg?v=2",
-    "slug": "beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026",
-    "isPopular": false,
-    "link": "blog/beyond-prompt-engineering-the-rise-of-compiled-llm-pipelines-in-2026.html",
     "id": 101
   }
 ]
