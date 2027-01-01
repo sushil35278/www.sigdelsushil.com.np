@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cybersecurity",
+    "title": "Architecture Decision: Securely Handling Sensitive User Input in Web Applications",
+    "summary": "This article explores the critical cybersecurity challenge of preventing sensitive user data, like passwords or credit card numbers, from being inadvertently logged or exposed in web application environments. We analyze various approaches to sanitizing and securing such inputs before they are processed or stored, ensuring compliance and mitigating risks.",
+    "date": "01 January 2027",
+    "author": "Sushil Sigdel",
+    "slug": "architecture-decision-securely-handling-sensitive-user-input-in-web-applications",
+    "image": "/assets/images/blog-covers/architecture-decision-securely-handling-sensitive-user-input-in-web-applications.svg?v=2",
+    "isPopular": false,
+    "link": "blog/architecture-decision-securely-handling-sensitive-user-input-in-web-applications.html",
+    "id": 101
+  },
+  {
     "category": "Distributed Systems",
     "title": "Architecture Decision: Choosing a Distributed Lock Manager Strategy in Kubernetes",
     "summary": "Examines the trade-offs between Redis Redlock, etcd native leases, and PostgreSQL Advisory Locks for coordinating exclusive access across distributed microservices. Includes a comparative evaluation matrix and failure-mode analysis.",
@@ -1185,18 +1197,6 @@
     "slug": "beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026",
     "isPopular": false,
     "link": "blog/beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "DevOps & SRE",
-    "title": "The 'You Build It, We Platform It' Debate: DevOps & SRE's Core Tension in 2026",
-    "summary": "The foundational DevOps mantra 'You Build It, You Run It' is facing its biggest challenge yet. In 2026, engineering leaders are grappling with the critical balance between developer autonomy and the rising imperative for standardized, opinionated Internal Developer Platforms. This article dives into the nuanced debate shaping the future of SRE and developer experience.",
-    "date": "21 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026.svg?v=2",
-    "slug": "the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026",
-    "isPopular": false,
-    "link": "blog/the-you-build-it-we-platform-it-debate-devops-sres-core-tension-in-2026.html",
     "id": 101
   }
 ]
