@@ -1,5 +1,17 @@
 [
   {
+    "category": "Cloud Architecture",
+    "title": "Troubleshooting Guide: Resolving AWS Transit Gateway Inter-Region Packet Drops Caused by Path MTU Black Holes",
+    "summary": "Learn how to diagnose and resolve elusive TCP connection hangs and packet drops caused by Path MTU Discovery failures across AWS Inter-Region Transit Gateway peer attachments. This troubleshooting guide provides a step-by-step diagnostic sequence, packet capture analysis techniques, and safe remediation steps.",
+    "date": "02 January 2027",
+    "author": "Sushil Sigdel",
+    "slug": "troubleshooting-guide-resolving-aws-transit-gateway-inter-region-packet-drops-caused-by-path-mtu-black-holes",
+    "image": "/assets/images/blog-covers/troubleshooting-guide-resolving-aws-transit-gateway-inter-region-packet-drops-caused-by-path-mtu-black-holes.svg?v=2",
+    "isPopular": false,
+    "link": "blog/troubleshooting-guide-resolving-aws-transit-gateway-inter-region-packet-drops-caused-by-path-mtu-black-holes.html",
+    "id": 101
+  },
+  {
     "category": "Cybersecurity",
     "title": "Architecture Decision: Securely Handling Sensitive User Input in Web Applications",
     "summary": "This article explores the critical cybersecurity challenge of preventing sensitive user data, like passwords or credit card numbers, from being inadvertently logged or exposed in web application environments. We analyze various approaches to sanitizing and securing such inputs before they are processed or stored, ensuring compliance and mitigating risks.",
@@ -1185,18 +1197,6 @@
     "slug": "clouds-great-rebalancing-act-strategic-repatriation-and-the-intelligent-edge-in-2026",
     "isPopular": false,
     "link": "blog/clouds-great-rebalancing-act-strategic-repatriation-and-the-intelligent-edge-in-2026.html",
-    "id": 101
-  },
-  {
-    "category": "Software Engineering",
-    "title": "Beyond Hallucination: The Rise of Deterministic Agentic Orchestration in 2026",
-    "summary": "As we move past the era of probabilistic 'chat-bot' sprawl, senior architects are shifting toward Deterministic Agentic Orchestration (DAO) to restore system reliability. This post explores why 2026 marks the end of the 'black-box' era and the return of formal verification in software engineering.",
-    "date": "22 September 2026",
-    "author": "Sushil Sigdel",
-    "image": "/assets/images/blog-covers/beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026.svg?v=2",
-    "slug": "beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026",
-    "isPopular": false,
-    "link": "blog/beyond-hallucination-the-rise-of-deterministic-agentic-orchestration-in-2026.html",
     "id": 101
   }
 ]
